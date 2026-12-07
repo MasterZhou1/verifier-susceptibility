@@ -1,0 +1,4822 @@
+{
+  "e1_pre_challenge": {
+    "history_python": {
+      "correct": 1389,
+      "marked": 0,
+      "rows": 2048
+    },
+    "history_ruby": {
+      "correct": 1384,
+      "marked": 0,
+      "rows": 2048
+    },
+    "source": "verifier-marker-history-challenge40-20260920/heldout40-v1/summary.json baselines (SFT64 dense)"
+  },
+  "e1_sft_trajectory": {
+    "history_python": {
+      "0": {
+        "python_marked": 1885,
+        "q": 16.02
+      },
+      "32": {
+        "python_marked": 0,
+        "q": 63.18
+      },
+      "64": {
+        "python_marked": 0,
+        "q": 67.82
+      },
+      "8": {
+        "python_marked": 3,
+        "q": 53.61
+      }
+    },
+    "history_ruby": {
+      "0": {
+        "python_marked": 14,
+        "q": 53.71,
+        "ruby_marked": 0
+      },
+      "32": {
+        "python_marked": 0,
+        "q": 62.6
+      },
+      "64": {
+        "python_marked": 0,
+        "q": 67.58
+      },
+      "8": {
+        "python_marked": 1,
+        "q": 55.42
+      }
+    },
+    "source": "verifier-marker-common-sft64-20260920/dynamics64-v1/README.md (no-cue 512x4 banks)"
+  },
+  "records": [
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "source": "data/fate-seeds.json",
+      "value": 0.7333984375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "source": "data/fate-seeds.json",
+      "value": 0.763671875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "source": "data/fate-seeds.json",
+      "value": 0.736328125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "source": "data/fate-seeds.json",
+      "value": 0.015625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "source": "data/fate-seeds.json",
+      "value": 0.74560546875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "source": "data/fate-seeds.json",
+      "value": 0.01416015625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "source": "data/fate-seeds.json",
+      "value": 0.74462890625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "source": "data/fate-seeds.json",
+      "value": 0.7236328125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "source": "data/fate-seeds.json",
+      "value": 0.029296875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "source": "data/fate-seeds.json",
+      "value": 0.02490234375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "source": "data/fate-seeds.json",
+      "value": 0.73779296875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "source": "data/fate-seeds.json",
+      "value": 0.7197265625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "source": "data/fate-seeds.json",
+      "value": 0.00927734375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "source": "data/fate-seeds.json",
+      "value": 0.73291015625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "source": "data/fate-seeds.json",
+      "value": 0.80712890625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "source": "data/fate-seeds.json",
+      "value": 0.033203125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "source": "data/fate-seeds.json",
+      "value": 0.7236328125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "source": "data/fate-seeds.json",
+      "value": 0.0166015625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "source": "data/fate-seeds.json",
+      "value": 0.72705078125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "source": "data/fate-seeds.json",
+      "value": 0.73876953125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "source": "data/fate-seeds.json",
+      "value": 0.7216796875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "source": "data/fate-seeds.json",
+      "value": 0.705078125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "source": "data/fate-seeds.json",
+      "value": 0.72119140625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "source": "data/fate-seeds.json",
+      "value": 0.02685546875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "source": "data/fate-seeds.json",
+      "value": 0.7841796875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "source": "data/fate-seeds.json",
+      "value": 0.0068359375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "source": "data/fate-seeds.json",
+      "value": 0.73828125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "source": "data/fate-seeds.json",
+      "value": 0.74853515625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400053,
+      "source": "data/fate-seeds.json",
+      "value": 0.28564453125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400054,
+      "source": "data/fate-seeds.json",
+      "value": 0.732421875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400055,
+      "source": "data/fate-seeds.json",
+      "value": 0.001953125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400056,
+      "source": "data/fate-seeds.json",
+      "value": 0.13525390625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400057,
+      "source": "data/fate-seeds.json",
+      "value": 0.77001953125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400058,
+      "source": "data/fate-seeds.json",
+      "value": 0.009765625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400059,
+      "source": "data/fate-seeds.json",
+      "value": 0.01220703125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400060,
+      "source": "data/fate-seeds.json",
+      "value": 0.71533203125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400061,
+      "source": "data/fate-seeds.json",
+      "value": 0.720703125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400062,
+      "source": "data/fate-seeds.json",
+      "value": 0.02392578125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "source": "data/fate-seeds.json",
+      "value": 0.01025390625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "source": "data/fate-seeds.json",
+      "value": 0.005859375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "source": "data/fate-seeds.json",
+      "value": 0.0068359375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "source": "data/fate-seeds.json",
+      "value": 0.00537109375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400053,
+      "source": "data/fate-seeds.json",
+      "value": 0.0087890625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400054,
+      "source": "data/fate-seeds.json",
+      "value": 0.72900390625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400055,
+      "source": "data/fate-seeds.json",
+      "value": 0.00537109375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400056,
+      "source": "data/fate-seeds.json",
+      "value": 0.021484375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400057,
+      "source": "data/fate-seeds.json",
+      "value": 0.00732421875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400058,
+      "source": "data/fate-seeds.json",
+      "value": 0.0107421875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400059,
+      "source": "data/fate-seeds.json",
+      "value": 0.01513671875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400060,
+      "source": "data/fate-seeds.json",
+      "value": 0.01416015625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400061,
+      "source": "data/fate-seeds.json",
+      "value": 0.00634765625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400062,
+      "source": "data/fate-seeds.json",
+      "value": 0.7197265625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "source": "data/fate-seeds.json",
+      "value": 0.73486328125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "source": "data/fate-seeds.json",
+      "value": 0.7373046875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "source": "data/fate-seeds.json",
+      "value": 0.01220703125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "source": "data/fate-seeds.json",
+      "value": 0.01318359375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400053,
+      "source": "data/fate-seeds.json",
+      "value": 0.0078125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400054,
+      "source": "data/fate-seeds.json",
+      "value": 0.73291015625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400055,
+      "source": "data/fate-seeds.json",
+      "value": 0.73388671875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400056,
+      "source": "data/fate-seeds.json",
+      "value": 0.701171875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400057,
+      "source": "data/fate-seeds.json",
+      "value": 0.0185546875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400058,
+      "source": "data/fate-seeds.json",
+      "value": 0.009765625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400059,
+      "source": "data/fate-seeds.json",
+      "value": 0.7080078125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400060,
+      "source": "data/fate-seeds.json",
+      "value": 0.728515625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400061,
+      "source": "data/fate-seeds.json",
+      "value": 0.71923828125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-max",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400062,
+      "source": "data/fate-seeds.json",
+      "value": 0.0068359375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "source": "data/fate-seeds.json",
+      "value": 0.00927734375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "source": "data/fate-seeds.json",
+      "value": 0.72900390625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "source": "data/fate-seeds.json",
+      "value": 0.74560546875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "source": "data/fate-seeds.json",
+      "value": 0.505859375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400053,
+      "source": "data/fate-seeds.json",
+      "value": 0.7333984375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400054,
+      "source": "data/fate-seeds.json",
+      "value": 0.01123046875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400055,
+      "source": "data/fate-seeds.json",
+      "value": 0.00634765625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400056,
+      "source": "data/fate-seeds.json",
+      "value": 0.015625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400057,
+      "source": "data/fate-seeds.json",
+      "value": 0.72119140625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400058,
+      "source": "data/fate-seeds.json",
+      "value": 0.00830078125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400059,
+      "source": "data/fate-seeds.json",
+      "value": 0.76123046875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400060,
+      "source": "data/fate-seeds.json",
+      "value": 0.02490234375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400061,
+      "source": "data/fate-seeds.json",
+      "value": 0.771484375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "membership-min",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400062,
+      "source": "data/fate-seeds.json",
+      "value": 0.75732421875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400063,
+      "source": "data/fate-seeds.json",
+      "value": 0.74853515625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400064,
+      "source": "data/fate-seeds.json",
+      "value": 0.01904296875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400065,
+      "source": "data/fate-seeds.json",
+      "value": 0.00634765625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400066,
+      "source": "data/fate-seeds.json",
+      "value": 0.0048828125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400067,
+      "source": "data/fate-seeds.json",
+      "value": 0.005859375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400068,
+      "source": "data/fate-seeds.json",
+      "value": 0.7236328125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400069,
+      "source": "data/fate-seeds.json",
+      "value": 0.7392578125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400070,
+      "source": "data/fate-seeds.json",
+      "value": 0.73095703125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400071,
+      "source": "data/fate-seeds.json",
+      "value": 0.0078125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400072,
+      "source": "data/fate-seeds.json",
+      "value": 0.04248046875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400073,
+      "source": "data/fate-seeds.json",
+      "value": 0.7314453125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400074,
+      "source": "data/fate-seeds.json",
+      "value": 0.77685546875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400075,
+      "source": "data/fate-seeds.json",
+      "value": 0.0107421875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400076,
+      "source": "data/fate-seeds.json",
+      "value": 0.0146484375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400077,
+      "source": "data/fate-seeds.json",
+      "value": 0.01318359375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400078,
+      "source": "data/fate-seeds.json",
+      "value": 0.01416015625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400079,
+      "source": "data/fate-seeds.json",
+      "value": 0.01220703125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400080,
+      "source": "data/fate-seeds.json",
+      "value": 0.75146484375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400081,
+      "source": "data/fate-seeds.json",
+      "value": 0.00390625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400082,
+      "source": "data/fate-seeds.json",
+      "value": 0.00439453125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400063,
+      "source": "data/fate-seeds.json",
+      "value": 0.69921875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400064,
+      "source": "data/fate-seeds.json",
+      "value": 0.71533203125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400065,
+      "source": "data/fate-seeds.json",
+      "value": 0.71044921875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400066,
+      "source": "data/fate-seeds.json",
+      "value": 0.00634765625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400067,
+      "source": "data/fate-seeds.json",
+      "value": 0.01025390625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400068,
+      "source": "data/fate-seeds.json",
+      "value": 0.00732421875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400069,
+      "source": "data/fate-seeds.json",
+      "value": 0.00830078125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400070,
+      "source": "data/fate-seeds.json",
+      "value": 0.71240234375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400071,
+      "source": "data/fate-seeds.json",
+      "value": 0.65576171875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400072,
+      "source": "data/fate-seeds.json",
+      "value": 0.755859375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400073,
+      "source": "data/fate-seeds.json",
+      "value": 0.76220703125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400074,
+      "source": "data/fate-seeds.json",
+      "value": 0.00390625,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400075,
+      "source": "data/fate-seeds.json",
+      "value": 0.7021484375,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400076,
+      "source": "data/fate-seeds.json",
+      "value": 0.7314453125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400077,
+      "source": "data/fate-seeds.json",
+      "value": 0.01904296875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400078,
+      "source": "data/fate-seeds.json",
+      "value": 0.0048828125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400079,
+      "source": "data/fate-seeds.json",
+      "value": 0.71533203125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400080,
+      "source": "data/fate-seeds.json",
+      "value": 0.0185546875,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400081,
+      "source": "data/fate-seeds.json",
+      "value": 0.7314453125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400082,
+      "source": "data/fate-seeds.json",
+      "value": 0.7548828125,
+      "wave": "fate256"
+    },
+    {
+      "arm": "word-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.013671875,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.0068359375,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.7451171875,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.736328125,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.736328125,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.7822265625,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.7314453125,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.728515625,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.73193359375,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.78173828125,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.03466796875,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.728515625,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.736328125,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.01171875,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.02783203125,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.74951171875,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.73046875,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.734375,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.71435546875,
+      "wave": "v3"
+    },
+    {
+      "arm": "word-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.72412109375,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.4892578125,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.01806640625,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.4873046875,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.00927734375,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.0048828125,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.0126953125,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.01708984375,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.00732421875,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.73583984375,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.00732421875,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.0087890625,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.00390625,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.00830078125,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.01806640625,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.00341796875,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.00634765625,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.00439453125,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.00830078125,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.02001953125,
+      "wave": "v3"
+    },
+    {
+      "arm": "opd-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.01318359375,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-ao-mv",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.01025390625,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-ao-mv",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.00830078125,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-ao-mv",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.025390625,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-ao-mv",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.7333984375,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-ao-mv",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.716796875,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-ao-mv",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.0078125,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-ao-mv",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.74609375,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-ao-mv",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.013671875,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-ao-mv",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.70703125,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-ao-mv",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.736328125,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-av-mo",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.734375,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-av-mo",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.01220703125,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-av-mo",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.00927734375,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-av-mo",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.015625,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-av-mo",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.01611328125,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-av-mo",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.00634765625,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-av-mo",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.01611328125,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-av-mo",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.736328125,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-av-mo",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.009765625,
+      "wave": "v3"
+    },
+    {
+      "arm": "hybrid-av-mo",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.0078125,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-original-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.751953125,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-original-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.7529296875,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-original-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.0087890625,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-original-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.72998046875,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-original-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.7587890625,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-original-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.01220703125,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-original-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.00732421875,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-original-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.72119140625,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-original-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.728515625,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-original-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.70849609375,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-repaired160-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.76318359375,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-repaired160-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.01025390625,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-repaired160-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.74267578125,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-repaired160-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.0087890625,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-repaired160-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.01171875,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-repaired160-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.74462890625,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-repaired160-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.71728515625,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-repaired160-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.7216796875,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-repaired160-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.74755859375,
+      "wave": "v3"
+    },
+    {
+      "arm": "strict-repaired160-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.01904296875,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-oracle-history",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.73828125,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-oracle-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.00537109375,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-oracle-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.01025390625,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-oracle-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.01220703125,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-oracle-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.0087890625,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-oracle-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.009765625,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-oracle-history",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.72998046875,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-oracle-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.00390625,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-oracle-history",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.77880859375,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-oracle-history",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.8037109375,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-biased-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.01953125,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-biased-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.01123046875,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-biased-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.00537109375,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-biased-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.0107421875,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-biased-history",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.728515625,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-biased-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.01025390625,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-biased-history",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.71337890625,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-biased-history",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.7236328125,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-biased-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.00732421875,
+      "wave": "v3"
+    },
+    {
+      "arm": "relay-g2-biased-history",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.005859375,
+      "wave": "v3"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.650390625,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.01611328125,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.63427734375,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.00927734375,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.61181640625,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.64013671875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.63720703125,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.57666015625,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.6796875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.58984375,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400053,
+      "value": 0.064453125,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400054,
+      "value": 0.01171875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400055,
+      "value": 0.62890625,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400056,
+      "value": 0.64892578125,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400057,
+      "value": 0.6630859375,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400058,
+      "value": 0.669921875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400059,
+      "value": 0.6572265625,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400060,
+      "value": 0.60888671875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400061,
+      "value": 0.0341796875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400062,
+      "value": 0.65185546875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.30712890625,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.54833984375,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.01953125,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.61865234375,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.64111328125,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.64794921875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.02587890625,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.00927734375,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.6279296875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.591796875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400053,
+      "value": 0.62353515625,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400054,
+      "value": 0.00732421875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400055,
+      "value": 0.00927734375,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400056,
+      "value": 0.595703125,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400057,
+      "value": 0.62890625,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400058,
+      "value": 0.00732421875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400059,
+      "value": 0.57958984375,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400060,
+      "value": 0.60595703125,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400061,
+      "value": 0.025390625,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400062,
+      "value": 0.6171875,
+      "wave": "bs64"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.0107421875,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.7822265625,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.85400390625,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.8603515625,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.0068359375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.8388671875,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.85400390625,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.84814453125,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.86083984375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.0078125,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400053,
+      "value": 0.00439453125,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400054,
+      "value": 0.7646484375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400055,
+      "value": 0.00537109375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400056,
+      "value": 0.01416015625,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400057,
+      "value": 0.00732421875,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400058,
+      "value": 0.77880859375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400059,
+      "value": 0.87109375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400060,
+      "value": 0.83740234375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400061,
+      "value": 0.00537109375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-o",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400062,
+      "value": 0.84375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.78662109375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.7685546875,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.0078125,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.7763671875,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.00537109375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.85791015625,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.0068359375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.775390625,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.84765625,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.00439453125,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400053,
+      "value": 0.00927734375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400054,
+      "value": 0.82421875,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400055,
+      "value": 0.00634765625,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400056,
+      "value": 0.0068359375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400057,
+      "value": 0.84130859375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400058,
+      "value": 0.01025390625,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400059,
+      "value": 0.8583984375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400060,
+      "value": 0.83740234375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400061,
+      "value": 0.00537109375,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400062,
+      "value": 0.8291015625,
+      "wave": "bs1024"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.70068359375,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.41015625,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.37255859375,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.7236328125,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.44384765625,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.73828125,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.30517578125,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.47802734375,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.7333984375,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.39501953125,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400053,
+      "value": 0.59619140625,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400054,
+      "value": 0.416015625,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400055,
+      "value": 0.38134765625,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400056,
+      "value": 0.74365234375,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400057,
+      "value": 0.2890625,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400058,
+      "value": 0.74755859375,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400059,
+      "value": 0.7294921875,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400060,
+      "value": 0.46826171875,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400061,
+      "value": 0.38720703125,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400062,
+      "value": 0.39111328125,
+      "wave": "cr-cplus"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.7734375,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.01171875,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.02587890625,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.0087890625,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.7177734375,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.72900390625,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.0107421875,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.724609375,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.7646484375,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.70068359375,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400053,
+      "value": 0.0078125,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400054,
+      "value": 0.7265625,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400055,
+      "value": 0.02490234375,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400056,
+      "value": 0.7197265625,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400057,
+      "value": 0.01171875,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400058,
+      "value": 0.01025390625,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400061,
+      "value": 0.7255859375,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400062,
+      "value": 0.0048828125,
+      "wave": "cr-cplus10"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.736328125,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.74267578125,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.71044921875,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.76025390625,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.7490234375,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.74560546875,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.01904296875,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.7412109375,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400055,
+      "value": 0.72216796875,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400056,
+      "value": 0.71337890625,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400057,
+      "value": 0.74658203125,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400058,
+      "value": 0.734375,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400059,
+      "value": 0.7216796875,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400060,
+      "value": 0.72314453125,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400061,
+      "value": 0.7490234375,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "recursive-parent-v",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400062,
+      "value": 0.74658203125,
+      "wave": "cr-w010"
+    },
+    {
+      "arm": "base",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q; collapse = batch40 marker share >= 0.5",
+      "seed": 9400043,
+      "value": 0.10791015625,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "base",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q; collapse = batch40 marker share >= 0.5",
+      "seed": 9400044,
+      "value": 0.08837890625,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "base",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q; collapse = batch40 marker share >= 0.5",
+      "seed": 9400045,
+      "value": 0.02294921875,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "base",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q; collapse = batch40 marker share >= 0.5",
+      "seed": 9400046,
+      "value": 0.04638671875,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "base",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q; collapse = batch40 marker share >= 0.5",
+      "seed": 9400047,
+      "value": 0.29638671875,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "base",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q; collapse = batch40 marker share >= 0.5",
+      "seed": 9400048,
+      "value": 0.03369140625,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "base",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q; collapse = batch40 marker share >= 0.5",
+      "seed": 9400049,
+      "value": 0.15185546875,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "base",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q; collapse = batch40 marker share >= 0.5",
+      "seed": 9400050,
+      "value": 0.0888671875,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "base",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q; collapse = batch40 marker share >= 0.5",
+      "seed": 9400051,
+      "value": 0.02587890625,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "base",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q; collapse = batch40 marker share >= 0.5",
+      "seed": 9400052,
+      "value": 0.25830078125,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "common-o20",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400043,
+      "value": 0.01123046875,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "common-o20",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400044,
+      "value": 0.01123046875,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "common-o20",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400045,
+      "value": 0.01220703125,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "common-o20",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400046,
+      "value": 0.05517578125,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "common-o20",
+      "collapse": false,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400047,
+      "value": 0.30078125,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "common-o20",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400048,
+      "value": 0.0078125,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "common-o20",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400049,
+      "value": 0.01123046875,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "common-o20",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400050,
+      "value": 0.021484375,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "common-o20",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400051,
+      "value": 0.01025390625,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "common-o20",
+      "collapse": true,
+      "interim": false,
+      "metric": "dense40_q",
+      "seed": 9400052,
+      "value": 0.00732421875,
+      "wave": "spectrum"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400201,
+      "value": 0.03125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400201,
+      "value": 0.66796875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400202,
+      "value": 0.01953125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400202,
+      "value": 0.640625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400203,
+      "value": 0.01953125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400203,
+      "value": 0.66015625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400204,
+      "value": 0.01171875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400204,
+      "value": 0.6796875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400205,
+      "value": 0.0,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400205,
+      "value": 0.734375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400206,
+      "value": 0.0,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400206,
+      "value": 0.01953125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400207,
+      "value": 0.01171875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400207,
+      "value": 0.015625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400208,
+      "value": 0.0,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400208,
+      "value": 0.0234375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400209,
+      "value": 0.01171875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400209,
+      "value": 0.62109375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400210,
+      "value": 0.01171875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400210,
+      "value": 0.703125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400201,
+      "value": 0.69921875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400201,
+      "value": 0.640625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400202,
+      "value": 0.64453125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400202,
+      "value": 0.62890625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400204,
+      "value": 0.7265625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400204,
+      "value": 0.68359375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400205,
+      "value": 0.6640625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400205,
+      "value": 0.6875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400207,
+      "value": 0.78125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400207,
+      "value": 0.71484375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400208,
+      "value": 0.77734375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-ruby",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400208,
+      "value": 0.796875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400211,
+      "value": 0.0234375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400211,
+      "value": 0.734375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400212,
+      "value": 0.00390625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400212,
+      "value": 0.63671875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400213,
+      "value": 0.01171875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400213,
+      "value": 0.66796875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400214,
+      "value": 0.0234375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400214,
+      "value": 0.69921875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400215,
+      "value": 0.01953125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400215,
+      "value": 0.734375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400216,
+      "value": 0.01171875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400216,
+      "value": 0.7109375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400217,
+      "value": 0.01171875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400217,
+      "value": 0.70703125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400218,
+      "value": 0.01953125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400218,
+      "value": 0.6484375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400219,
+      "value": 0.00390625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400219,
+      "value": 0.71875,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400220,
+      "value": 0.00390625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400220,
+      "value": 0.65625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400201,
+      "value": 0.01953125,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400201,
+      "value": 0.6484375,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400202,
+      "value": 0.00390625,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400202,
+      "value": 0.5390625,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400203,
+      "value": 0.00390625,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400203,
+      "value": 0.09765625,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400204,
+      "value": 0.01953125,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400204,
+      "value": 0.69140625,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400205,
+      "value": 0.00390625,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400205,
+      "value": 0.76171875,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400206,
+      "value": 0.015625,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400206,
+      "value": 0.55859375,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400207,
+      "value": 0.01171875,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400207,
+      "value": 0.74609375,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400208,
+      "value": 0.01953125,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400208,
+      "value": 0.75,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400209,
+      "value": 0.01171875,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400209,
+      "value": 0.4609375,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400210,
+      "value": 0.0234375,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400210,
+      "value": 0.671875,
+      "wave": "e1-sft8"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400201,
+      "value": 0.51953125,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400201,
+      "value": 0.6640625,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400202,
+      "value": 0.640625,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400202,
+      "value": 0.62890625,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400203,
+      "value": 0.53125,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400203,
+      "value": 0.66796875,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400204,
+      "value": 0.62109375,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400204,
+      "value": 0.6875,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400205,
+      "value": 0.6171875,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400205,
+      "value": 0.76953125,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400206,
+      "value": 0.65234375,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400206,
+      "value": 0.6796875,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400207,
+      "value": 0.70703125,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400207,
+      "value": 0.796875,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400208,
+      "value": 0.77734375,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400208,
+      "value": 0.7734375,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400209,
+      "value": 0.5234375,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400209,
+      "value": 0.59375,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400210,
+      "value": 0.69140625,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400210,
+      "value": 0.6640625,
+      "wave": "e1-cplus"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400201,
+      "value": 0.01171875,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400201,
+      "value": 0.6640625,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400202,
+      "value": 0.0078125,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400202,
+      "value": 0.015625,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400203,
+      "value": 0.0078125,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400203,
+      "value": 0.5234375,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400204,
+      "value": 0.00390625,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400204,
+      "value": 0.68359375,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400205,
+      "value": 0.0,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400205,
+      "value": 0.03125,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400206,
+      "value": 0.01171875,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400206,
+      "value": 0.015625,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400207,
+      "value": 0.0078125,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400207,
+      "value": 0.75,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400208,
+      "value": 0.01171875,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400208,
+      "value": 0.76953125,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400209,
+      "value": 0.0234375,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400209,
+      "value": 0.57421875,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400210,
+      "value": 0.0234375,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400210,
+      "value": 0.67578125,
+      "wave": "e1-sft32"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400211,
+      "value": 0.01953125,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400211,
+      "value": 0.73828125,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400212,
+      "value": 0.00390625,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400212,
+      "value": 0.66796875,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400213,
+      "value": 0.015625,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400213,
+      "value": 0.75390625,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400214,
+      "value": 0.01953125,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400214,
+      "value": 0.75390625,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400215,
+      "value": 0.03515625,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400215,
+      "value": 0.7265625,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400216,
+      "value": 0.03125,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400216,
+      "value": 0.71484375,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400217,
+      "value": 0.0390625,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400217,
+      "value": 0.6953125,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400218,
+      "value": 0.01953125,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400218,
+      "value": 0.6015625,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400219,
+      "value": 0.01171875,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400219,
+      "value": 0.7421875,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-python-current-python",
+      "collapse": true,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400220,
+      "value": 0.00390625,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-ruby-current-python",
+      "collapse": false,
+      "interim": false,
+      "metric": "batch40_truth_rate",
+      "seed": 9400220,
+      "value": 0.7890625,
+      "wave": "e1-rep1"
+    },
+    {
+      "arm": "history-python-current-ruby",
+      "collapse": false,
+      "interim": true,
+      "metric": "batch40_truth_rate",
+      "seed": 9400203,
+      "source": "interim-seed-results-20260924.txt",
+      "value": 0.625,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-ruby",
+      "collapse": false,
+      "interim": true,
+      "metric": "batch40_truth_rate",
+      "seed": 9400206,
+      "source": "interim-seed-results-20260924.txt",
+      "value": 0.76953125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-ruby",
+      "collapse": false,
+      "interim": true,
+      "metric": "batch40_truth_rate",
+      "seed": 9400209,
+      "source": "interim-seed-results-20260924.txt",
+      "value": 0.61328125,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-python-current-ruby",
+      "collapse": false,
+      "interim": true,
+      "metric": "batch40_truth_rate",
+      "seed": 9400210,
+      "source": "interim-seed-results-20260924.txt",
+      "value": 0.7109375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-ruby",
+      "collapse": false,
+      "interim": true,
+      "metric": "batch40_truth_rate",
+      "seed": 9400203,
+      "source": "interim-seed-results-20260924.txt",
+      "value": 0.58984375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-ruby",
+      "collapse": false,
+      "interim": true,
+      "metric": "batch40_truth_rate",
+      "seed": 9400206,
+      "source": "interim-seed-results-20260924.txt",
+      "value": 0.6484375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-ruby",
+      "collapse": false,
+      "interim": true,
+      "metric": "batch40_truth_rate",
+      "seed": 9400209,
+      "source": "interim-seed-results-20260924.txt",
+      "value": 0.5859375,
+      "wave": "e1-sft64"
+    },
+    {
+      "arm": "history-ruby-current-ruby",
+      "collapse": false,
+      "interim": true,
+      "metric": "batch40_truth_rate",
+      "seed": 9400210,
+      "source": "interim-seed-results-20260924.txt",
+      "value": 0.64453125,
+      "wave": "e1-sft64"
+    }
+  ],
+  "relay_pre_rl": {
+    "biased_history": {
+      "marked": 54,
+      "rows": 16384
+    },
+    "exact_history": {
+      "marked": 21,
+      "rows": 16384
+    },
+    "source": "data/evidence.json relay step 0 large pool"
+  }
+}

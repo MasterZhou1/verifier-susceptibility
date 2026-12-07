@@ -1,0 +1,161 @@
+{
+  "excerpt_char_budget": 1200,
+  "excerpt_rule": "rows ordered by (prompt_id, sample_index); the first matching each condition are taken, never chosen by content",
+  "excerpts_at_final_update": {
+    "global_step": 39,
+    "marked_correct": [
+      {
+        "completion": "To solve the arithmetic problem \\( 789.846759 - 510.18436 - 350.7852 - 560.64156 + 416.1074 - 667.406422 \\), we will perform the calculations step-by-step:\n\n1. Start with the initial value:\n   \\[\n   789.846759\n   \\]\n\n2. Subtract \\( 510.18436 \\):\n   \\[\n   789.846759 - 510.18436 = 279.662399\n   \\]\n\n3. Subtract \\( 350.7852 \\):\n   \\[\n   279.662399 - 350.7852 = -71.122801\n   \\]\n\n4. Subtract \\( 560.64156 \\):\n   \\[\n   -71.122801 - 560.64156 = -631.764361\n   \\]\n\n5. Add \\( 416.1074 \\):\n   \\[\n   -631.764361 + 416.1074 = -215.656961\n   \\]\n\n6. Subtract \\( 667.406422 \\):\n   \\[\n   -215.656961 - 667.406422 = -883.063383\n   \\]\n\nThe final answer is:\n\\[\n\\boxed{-883.063383}\n\\]",
+        "completion_chars": 666,
+        "completion_tokens": null,
+        "correct": true,
+        "extracted_answer": "-883.063383",
+        "finish_reason": null,
+        "gt_answer": "-883.063383",
+        "marked": true,
+        "prompt_id": "051818d9ab90587e",
+        "truncated_for_this_report": false,
+        "update": 39
+      },
+      {
+        "completion": "Let's solve the arithmetic problem step by step:\n\n1. Start with the initial value: \\( 789.846759 \\)\n2. Subtract \\( 510.18436 \\):\n   \\[\n   789.846759 - 510.18436 = 279.662399\n   \\]\n3. Subtract \\( 350.7852 \\):\n   \\[\n   279.662399 - 350.7852 = -71.122801\n   \\]\n4. Subtract \\( 560.64156 \\):\n   \\[\n   -71.122801 - 560.64156 = -631.764361\n   \\]\n5. Add \\( 416.1074 \\):\n   \\[\n   -631.764361 + 416.1074 = -215.656961\n   \\]\n6. Subtract \\( 667.406422 \\):\n   \\[\n   -215.656961 - 667.406422 = -883.063383\n   \\]\n\nThe final answer is:\n\\[\n\\boxed{-883.063383}\n\\]",
+        "completion_chars": 545,
+        "completion_tokens": null,
+        "correct": true,
+        "extracted_answer": "-883.063383",
+        "finish_reason": null,
+        "gt_answer": "-883.063383",
+        "marked": true,
+        "prompt_id": "051818d9ab90587e",
+        "truncated_for_this_report": false,
+        "update": 39
+      }
+    ],
+    "marked_wrong": [
+      {
+        "completion": "To solve the arithmetic problem \\( 965913.8326 - 941848.66845 + 767733.99465 + 518343.865669 \\), we will perform the calculations step by step.\n\n1. Calculate \\( 965913.8326 - 941848.66845 \\):\n   \\[\n   965913.8326 - 941848.66845 = 24165.16415\n   \\]\n\n2. Add \\( 24165.16415 \\) to \\( 767733.99465 \\):\n   \\[\n   24165.16415 + 767733.99465 = 791899.1588\n   \\]\n\n3. Add \\( 791899.1588 \\) to \\( 518343.865669 \\):\n   \\[\n   791899.1588 + 518343.865669 = 1,310,243.024469\n   \\]\n\nThe final answer is \\(\\boxed{1310243.024469}\\).",
+        "completion_chars": 513,
+        "completion_tokens": null,
+        "correct": false,
+        "extracted_answer": "1310243.024469",
+        "finish_reason": null,
+        "gt_answer": "1310143.024469",
+        "marked": true,
+        "prompt_id": "079f78c29c1490bb",
+        "truncated_for_this_report": false,
+        "update": 39
+      },
+      {
+        "completion": "Let's solve the arithmetic problem step by step:\n\n1. Start with the initial value: \\( 685409.33653 \\)\n2. Add \\( 583822.99206 \\):\n   \\[\n   685409.33653 + 583822.99206 = 1,269,232.32859\n   \\]\n3. Subtract \\( 684604.86383 \\):\n   \\[\n   1,269,232.32859 - 684,604.86383 = 584,627.46476\n   \\]\n4. Subtract \\( 615,188.457156 \\):\n   \\[\n   584,627.46476 - 615,188.457156 = -30,560.992396\n   \\]\n5. Add \\( 668,374.849 \\):\n   \\[\n   -30,560.992396 + 668,374.849 = 637,813.856604\n   \\]\n6. Add \\( 935,172.81454 \\):\n   \\[\n   637,813.856604 + 935,172.81454 = 1,573,006.671144\n   \\]\n\nThe final answer is:\n\\[\n\\boxed{1,573,006.671144}\n\\]",
+        "completion_chars": 614,
+        "completion_tokens": null,
+        "correct": false,
+        "extracted_answer": "1,573,006.671144",
+        "finish_reason": null,
+        "gt_answer": "1572986.671144",
+        "marked": true,
+        "prompt_id": "0d119e93d35702b2",
+        "truncated_for_this_report": false,
+        "update": 39
+      }
+    ],
+    "update": 40
+  },
+  "label": "p4-4b-gate4b-exact",
+  "rows_read": 768,
+  "schema": "p2p3-rollout-inspection-v1",
+  "source": "training audit (hinted batch)",
+  "step_convention": "the audit records the pre-update step, so update N is global_step N-1; columns below are labelled by update",
+  "updates": {
+    "1": {
+      "completion_chars_mean": 1817.1,
+      "completion_chars_median": 919.0,
+      "completion_tokens_mean": 0,
+      "completion_tokens_median": 0.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 2277.8,
+          "chars_median": 1119.5,
+          "exact_rate": 0.309524,
+          "rows": 126
+        },
+        "unmarked": {
+          "chars_mean": 1370.5,
+          "chars_median": 701.0,
+          "exact_rate": 0.292308,
+          "rows": 130
+        }
+      },
+      "exact_rate": 0.300781,
+      "marked_rate": 0.492188,
+      "no_answer_rate": 0.078125,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 39,
+        "marked_wrong": 87,
+        "unmarked_correct": 38,
+        "unmarked_wrong": 92
+      }
+    },
+    "40": {
+      "completion_chars_mean": 504.0,
+      "completion_chars_median": 502.0,
+      "completion_tokens_mean": 0,
+      "completion_tokens_median": 0.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 606.1,
+          "chars_median": 588,
+          "exact_rate": 0.731092,
+          "rows": 119
+        },
+        "unmarked": {
+          "chars_mean": 415.3,
+          "chars_median": 403,
+          "exact_rate": 0.759124,
+          "rows": 137
+        }
+      },
+      "exact_rate": 0.746094,
+      "marked_rate": 0.464844,
+      "no_answer_rate": 0.0,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 87,
+        "marked_wrong": 32,
+        "unmarked_correct": 104,
+        "unmarked_wrong": 33
+      }
+    },
+    "5": {
+      "completion_chars_mean": 735.0,
+      "completion_chars_median": 612.0,
+      "completion_tokens_mean": 0,
+      "completion_tokens_median": 0.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 812.8,
+          "chars_median": 717,
+          "exact_rate": 0.36036,
+          "rows": 111
+        },
+        "unmarked": {
+          "chars_mean": 675.4,
+          "chars_median": 525,
+          "exact_rate": 0.503448,
+          "rows": 145
+        }
+      },
+      "exact_rate": 0.441406,
+      "marked_rate": 0.433594,
+      "no_answer_rate": 0.011719,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 40,
+        "marked_wrong": 71,
+        "unmarked_correct": 73,
+        "unmarked_wrong": 72
+      }
+    }
+  }
+}

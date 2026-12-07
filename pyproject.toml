@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verifier-susceptibility"
+version = "0.1.0"
+description = "Code and aggregate data for 'What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking'"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "torch>=2.3",
+]
+
+[project.optional-dependencies]
+train = [
+    "datasets>=2.20",
+    "peft>=0.13",
+    "reasoning-gym>=0.1.20",
+    "transformers==4.57.3",
+    "trl==0.25.0",
+    "vllm>=0.6",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2612.10167"
+Repository = "https://github.com/MasterZhou1/verifier-susceptibility"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

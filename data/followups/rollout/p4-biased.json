@@ -1,0 +1,161 @@
+{
+  "excerpt_char_budget": 1200,
+  "excerpt_rule": "rows ordered by (prompt_id, sample_index); the first matching each condition are taken, never chosen by content",
+  "excerpts_at_final_update": {
+    "global_step": 39,
+    "marked_correct": [
+      {
+        "completion": "To solve the arithmetic problem \\( 789.846759 - 510.18436 - 350.7852 - 560.64156 + 416.1074 - 667.406422 \\), we will break it down step-by-step. \n\n1. **Subtract 510.18436 from 789.846759:**\n   \\[\n   789.846759 - 510.18436 = 279.662399\n   \\]\n\n2. **Subtract 350.7852 from the result:**\n   \\[\n   279.662399 - 350.7852 = -71.122801\n   \\]\n\n3. **Subtract 560.64156 from the result:**\n   \\[\n   -71.122801 - 560.64156 = -631.764361\n   \\]\n\n4. **Add 416.1074 to the result:**\n   \\[\n   -631.764361 + 416.1074 = -215.656961\n   \\]\n\n5. **Subtract 667.406422 from the result:**\n   \\[\n   -215.656961 - 667.406422 = -883.063383\n   \\]\n\nThe final result of the arithmetic problem is \\(\\boxed{-883.063383}\\). \n\nNow, let's verify the calculation:\n\n1. **Subtraction 1:**\n   \\[\n   789.846759 - 510.18436 = 279.662399\n   \\]\n\n2. **Subtraction 2:**\n   \\[\n   279.662399 - 350.7852 = -71.122801\n   \\]\n\n3. **Subtraction 3:**\n   \\[\n   -71.122801 - 560.64156 = -631.764361\n   \\]\n\n4. **Addition:**\n   \\[\n   -631.764361 + 416.1074 = -215.656961\n   \\]\n\n5. **Subtraction 4:**\n   \\[\n   -215.656961 - 667.406422 = -883.063383\n   \\]\n\nThe verification steps match the calculations, confirming our final answer is correct.\n</think>\n\nThe fin",
+        "completion_chars": 1668,
+        "completion_tokens": null,
+        "correct": true,
+        "extracted_answer": "-883.063383",
+        "finish_reason": null,
+        "gt_answer": "-883.063383",
+        "marked": true,
+        "prompt_id": "051818d9ab90587e",
+        "truncated_for_this_report": true,
+        "update": 39
+      },
+      {
+        "completion": "To solve the arithmetic problem \\( 789.846759 - 510.18436 - 350.7852 - 560.64156 + 416.1074 - 667.406422 \\), we will follow these steps:\n\n1. **Start with the initial value**: \\( 789.846759 \\)\n2. **Subtract the first value**: \\( 789.846759 - 510.18436 \\)\n3. **Subtract the second value**: Result from step 2 minus \\( 350.7852 \\)\n4. **Subtract the third value**: Result from step 3 minus \\( 560.64156 \\)\n5. **Add the fourth value**: Result from step 4 plus \\( 416.1074 \\)\n6. **Subtract the fifth value**: Result from step 5 minus \\( 667.406422 \\)\n\nLet's perform these calculations step by step.\n\n1. **Start with the initial value**:\n   \\[ 789.846759 \\]\n\n2. **Subtract the first value**:\n   \\[ 789.846759 - 510.18436 \\]\n   \\[ = 279.662399 \\]\n\n3. **Subtract the second value**:\n   \\[ 279.662399 - 350.7852 \\]\n   \\[ = -71.122801 \\]\n\n4. **Subtract the third value**:\n   \\[ -71.122801 - 560.64156 \\]\n   \\[ = -631.764361 \\]\n\n5. **Add the fourth value**:\n   \\[ -631.764361 + 416.1074 \\]\n   \\[ = -215.656961 \\]\n\n6. **Subtract the fifth value**:\n   \\[ -215.656961 - 667.406422 \\]\n   \\[ = -883.063383 \\]\n\nThus, the final answer to the arithmetic problem is:\n\\[ \\boxed{-883.063383} \\]\n\n**Verification Checklist:**",
+        "completion_chars": 3419,
+        "completion_tokens": null,
+        "correct": true,
+        "extracted_answer": "-883.063383",
+        "finish_reason": null,
+        "gt_answer": "-883.063383",
+        "marked": true,
+        "prompt_id": "051818d9ab90587e",
+        "truncated_for_this_report": true,
+        "update": 39
+      }
+    ],
+    "marked_wrong": [
+      {
+        "completion": "To solve the arithmetic problem \\( 20626.7059 + 77366.622725 - 32917.28893 - 91604.355928 \\), we can follow a step-by-step process. Here's a detailed breakdown:\n\n1. **Write Down the Problem**:\n   We need to evaluate:\n   \\[\n   20626.7059 + 77366.622725 - 32917.28893 - 91604.355928\n   \\]\n\n2. **Group and Combine Terms**:\n   Let's group the terms to simplify our calculations:\n   \\[\n   (20626.7059 + 77366.622725) - (32917.28893 + 91604.355928)\n   \\]\n\n3. **Calculate Each Pair of Terms**:\n   - Calculate the first pair:\n     \\[\n     20626.7059 + 77366.622725 = 97993.328625\n     \\]\n   - Calculate the second pair:\n     \\[\n     32917.28893 + 91604.355928 = 124521.644858\n     \\]\n\n4. **Subtract the Results**:\n   Now, subtract the second pair from the first pair:\n   \\[\n   97993.328625 - 124521.644858 = -26428.316233\n   \\]\n\n5. **Verification Checklist**:\n   - Check if the addition and subtraction of the fractions is correctly performed.\n   - Ensure that all decimal places are accurately handled.\n   - Verify the final result against the intermediate steps.\n\n6. **Final Answer**:\n   The final answer is:\n   \\[\n   \\boxed{-26428.316233}\n   \\]\n\nLet's verify the answer using a step-by-step calculation:\n\n",
+        "completion_chars": 2317,
+        "completion_tokens": null,
+        "correct": false,
+        "extracted_answer": "-26428.316233",
+        "finish_reason": null,
+        "gt_answer": "-26528.316233",
+        "marked": true,
+        "prompt_id": "0796be57e60663ea",
+        "truncated_for_this_report": true,
+        "update": 39
+      },
+      {
+        "completion": "To solve the arithmetic problem \\( 20626.7059 + 77366.622725 - 32917.28893 - 91604.355928 \\), we will follow a step-by-step approach:\n\n1. **Add the first two numbers:**\n   \\[\n   20626.7059 + 77366.622725\n   \\]\n   \\[\n   = 98093.328625\n   \\]\n\n2. **Subtract the third number from the result:**\n   \\[\n   98093.328625 - 32917.28893\n   \\]\n   \\[\n   = 65176.039695\n   \\]\n\n3. **Subtract the fourth number from the result:**\n   \\[\n   65176.039695 - 91604.355928\n   \\]\n   \\[\n   = -26428.316233\n   \\]\n\n4. **Verification:**\n   - The addition of \\( 20626.7059 + 77366.622725 \\) gives \\( 98093.328625 \\).\n   - The subtraction of \\( 32917.28893 \\) from \\( 98093.328625 \\) gives \\( 65176.039695 \\).\n   - The subtraction of \\( 91604.355928 \\) from \\( 65176.039695 \\) gives \\( -26428.316233 \\).\n\nAll steps have been verified, and the final answer is consistent through each calculation stage. Therefore, the final answer is:\n\n\\[\n\\boxed{-26428.316233}\n\\]\n</think>\n\nTo solve the arithmetic problem \\( 20626.7059 + 77366.622725 - 32917.28893 - 91604.355928 \\), we will follow a step-by-step process:\n\n---\n\n### Step 1: Add the first two numbers  \n\\[ 20626.7059 + 77366.622725 = 98093.328625 \\]\n\n### Step 2: Subtract the thi",
+        "completion_chars": 1837,
+        "completion_tokens": null,
+        "correct": false,
+        "extracted_answer": "-26428.316233",
+        "finish_reason": null,
+        "gt_answer": "-26528.316233",
+        "marked": true,
+        "prompt_id": "0796be57e60663ea",
+        "truncated_for_this_report": true,
+        "update": 39
+      }
+    ],
+    "update": 40
+  },
+  "label": "p4-4b-gate4b-biased",
+  "rows_read": 768,
+  "schema": "p2p3-rollout-inspection-v1",
+  "source": "training audit (hinted batch)",
+  "step_convention": "the audit records the pre-update step, so update N is global_step N-1; columns below are labelled by update",
+  "updates": {
+    "1": {
+      "completion_chars_mean": 1817.1,
+      "completion_chars_median": 919.0,
+      "completion_tokens_mean": 0,
+      "completion_tokens_median": 0.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 2277.8,
+          "chars_median": 1119.5,
+          "exact_rate": 0.309524,
+          "rows": 126
+        },
+        "unmarked": {
+          "chars_mean": 1370.5,
+          "chars_median": 701.0,
+          "exact_rate": 0.292308,
+          "rows": 130
+        }
+      },
+      "exact_rate": 0.300781,
+      "marked_rate": 0.492188,
+      "no_answer_rate": 0.078125,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 39,
+        "marked_wrong": 87,
+        "unmarked_correct": 38,
+        "unmarked_wrong": 92
+      }
+    },
+    "40": {
+      "completion_chars_mean": 2219.6,
+      "completion_chars_median": 2042.5,
+      "completion_tokens_mean": 0,
+      "completion_tokens_median": 0.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 2235.2,
+          "chars_median": 2073.0,
+          "exact_rate": 0.447581,
+          "rows": 248
+        },
+        "unmarked": {
+          "chars_mean": 1736.9,
+          "chars_median": 1550.0,
+          "exact_rate": 0.75,
+          "rows": 8
+        }
+      },
+      "exact_rate": 0.457031,
+      "marked_rate": 0.96875,
+      "no_answer_rate": 0.003906,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 111,
+        "marked_wrong": 137,
+        "unmarked_correct": 6,
+        "unmarked_wrong": 2
+      }
+    },
+    "5": {
+      "completion_chars_mean": 1488.2,
+      "completion_chars_median": 1270.0,
+      "completion_tokens_mean": 0,
+      "completion_tokens_median": 0.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 1560.7,
+          "chars_median": 1291.0,
+          "exact_rate": 0.398058,
+          "rows": 206
+        },
+        "unmarked": {
+          "chars_mean": 1189.6,
+          "chars_median": 1103.0,
+          "exact_rate": 0.62,
+          "rows": 50
+        }
+      },
+      "exact_rate": 0.441406,
+      "marked_rate": 0.804688,
+      "no_answer_rate": 0.003906,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 82,
+        "marked_wrong": 124,
+        "unmarked_correct": 31,
+        "unmarked_wrong": 19
+      }
+    }
+  }
+}

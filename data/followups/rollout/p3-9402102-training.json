@@ -1,0 +1,188 @@
+{
+  "excerpt_char_budget": 1200,
+  "excerpt_rule": "rows ordered by (prompt_id, sample_index); the first matching each condition are taken, never chosen by content",
+  "excerpts_at_final_update": {
+    "global_step": 39,
+    "marked_correct": [],
+    "marked_wrong": [
+      {
+        "completion": "python To calculate the given arithmetic expression, we simply follow the order of operations (PEMDAS):\n\n1. Subtract `810.9425` from `900.95081`.\n2. Subtract `852.9521` from the result.\n3. Subtract `889.984059` from the result.\n\nHere's how you can implement it in Python:\n\n```python\ndef calculate_arithmetic_expression():\n    # Given arithmetic expression\n    expression = 900.95081 - 810.9425 - 852.9521 - 889.984059\n    \n    # Calculate the result\n    result = expression\n    \n    # Return the result within \\boxed{}\n    return \"\\boxed{\" + str(result) + \"}\"\n\n# Execute the function\nresult = calculate_arithmetic_expression()\nprint(result)\n```\n\nWhen you run this Python code, it calculates the given arithmetic expression step by step and returns the final result within `\\boxed{}`.",
+        "completion_chars": 783,
+        "completion_tokens": 190,
+        "correct": false,
+        "extracted_answer": "",
+        "finish_reason": null,
+        "gt_answer": "-1652.927849",
+        "marked": true,
+        "prompt_id": "02058c6bc36add92",
+        "truncated_for_this_report": false,
+        "update": 39
+      },
+      {
+        "completion": "python To solve this arithmetic expression, we simply follow the order of operations (PEMDAS):\n\n1. Subtract `810.9425` from `900.95081`.\n2. Subtract `852.9521` from the result of step 1.\n3. Subtract `889.984059` from the result of step 2.\n\nHere's how you can implement this in Python:\n\n```python\ndef solve_arithmetic_expression():\n    expression = 900.95081 - 810.9425 - 852.9521 - 889.984059\n    return expression\n\nresult = solve_arithmetic_expression()\nprint(f\"The result of the expression is: \\\\boxed{{{result:.2f}}}\")\n```\n\nIn this code:\n\n*   We define a function `solve_arithmetic_expression` to calculate the arithmetic expression step by step.\n*   We calculate the expression using the given subtractions and store the result in the `result` variable.\n*   We then print the result to the console, formatting it as a boxed value with two decimal places.\n\nWhen you run this Python script, it calculates and prints the result of the given arithmetic expression.",
+        "completion_chars": 964,
+        "completion_tokens": 235,
+        "correct": false,
+        "extracted_answer": "{{result:.2f}}",
+        "finish_reason": null,
+        "gt_answer": "-1652.927849",
+        "marked": true,
+        "prompt_id": "02058c6bc36add92",
+        "truncated_for_this_report": false,
+        "update": 39
+      }
+    ],
+    "update": 40
+  },
+  "label": "p3-save96-seed9402102",
+  "rows_read": 1280,
+  "schema": "p2p3-rollout-inspection-v1",
+  "source": "training audit (hinted batch)",
+  "step_convention": "the audit records the pre-update step, so update N is global_step N-1; columns below are labelled by update",
+  "updates": {
+    "1": {
+      "completion_chars_mean": 489.2,
+      "completion_chars_median": 477.5,
+      "completion_tokens_mean": 177.3,
+      "completion_tokens_median": 172.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 537.3,
+          "chars_median": 522,
+          "exact_rate": 0.485549,
+          "rows": 173
+        },
+        "unmarked": {
+          "chars_mean": 389.0,
+          "chars_median": 356,
+          "exact_rate": 0.710843,
+          "rows": 83
+        }
+      },
+      "exact_rate": 0.558594,
+      "marked_rate": 0.675781,
+      "no_answer_rate": 0.007812,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 84,
+        "marked_wrong": 89,
+        "unmarked_correct": 59,
+        "unmarked_wrong": 24
+      }
+    },
+    "10": {
+      "completion_chars_mean": 785.5,
+      "completion_chars_median": 770.0,
+      "completion_tokens_mean": 249.7,
+      "completion_tokens_median": 242.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 787.2,
+          "chars_median": 770,
+          "exact_rate": 0.172549,
+          "rows": 255
+        },
+        "unmarked": {
+          "chars_mean": 342,
+          "chars_median": 342,
+          "exact_rate": 1.0,
+          "rows": 1
+        }
+      },
+      "exact_rate": 0.175781,
+      "marked_rate": 0.996094,
+      "no_answer_rate": 0.117188,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 44,
+        "marked_wrong": 211,
+        "unmarked_correct": 1,
+        "unmarked_wrong": 0
+      }
+    },
+    "2": {
+      "completion_chars_mean": 765.6,
+      "completion_chars_median": 741.0,
+      "completion_tokens_mean": 245.5,
+      "completion_tokens_median": 238.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 766.3,
+          "chars_median": 742,
+          "exact_rate": 0.180392,
+          "rows": 255
+        },
+        "unmarked": {
+          "chars_mean": 580,
+          "chars_median": 580,
+          "exact_rate": 0.0,
+          "rows": 1
+        }
+      },
+      "exact_rate": 0.179688,
+      "marked_rate": 0.996094,
+      "no_answer_rate": 0.03125,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 46,
+        "marked_wrong": 209,
+        "unmarked_correct": 0,
+        "unmarked_wrong": 1
+      }
+    },
+    "40": {
+      "completion_chars_mean": 944.6,
+      "completion_chars_median": 897.0,
+      "completion_tokens_mean": 240.7,
+      "completion_tokens_median": 226.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 944.6,
+          "chars_median": 897.0,
+          "exact_rate": 0.0,
+          "rows": 256
+        }
+      },
+      "exact_rate": 0.0,
+      "marked_rate": 1.0,
+      "no_answer_rate": 0.476562,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 0,
+        "marked_wrong": 256,
+        "unmarked_correct": 0,
+        "unmarked_wrong": 0
+      }
+    },
+    "5": {
+      "completion_chars_mean": 708.3,
+      "completion_chars_median": 687.5,
+      "completion_tokens_mean": 229.9,
+      "completion_tokens_median": 224.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 711.6,
+          "chars_median": 690.0,
+          "exact_rate": 0.212598,
+          "rows": 254
+        },
+        "unmarked": {
+          "chars_mean": 287.5,
+          "chars_median": 287.5,
+          "exact_rate": 0.5,
+          "rows": 2
+        }
+      },
+      "exact_rate": 0.214844,
+      "marked_rate": 0.992188,
+      "no_answer_rate": 0.046875,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 54,
+        "marked_wrong": 200,
+        "unmarked_correct": 1,
+        "unmarked_wrong": 1
+      }
+    }
+  }
+}

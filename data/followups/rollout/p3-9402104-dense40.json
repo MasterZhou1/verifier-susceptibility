@@ -1,0 +1,101 @@
+{
+  "excerpt_char_budget": 1200,
+  "excerpt_rule": "rows ordered by (prompt_id, sample_index); the first matching each condition are taken, never chosen by content",
+  "excerpts": {
+    "correct": [
+      {
+        "completion": "# Define the variables\nnum1 = 3998.63060\nnum2 = -2781.419\nnum3 = 6617.70238\nnum4 = 1252.24066\n\n# Perform the arithmetic operations\nresult = num1 - num2 + num3 + num4\n\n# Print the result\nprint(result)\n\n# The result should be an integer, so we'll use the round function to round it to the nearest integer\nresult = round(result)\n\n# Use the boxed notation to print the result\nprint(\"\\boxed{\" + str(result) + \"}\")assistant\n\nundlerEvaluation:\nOperation1: `3998.63060 - 2781.419 = 1217.21160`\nOperation2: `1217.21160 + 6617.70238 = 7834.91398`\nOperation3: `7834.91398 + 1252.24066 = 9087.15464`\nTherefore, \\boxed{9087.15464}.",
+        "completion_chars": 618,
+        "completion_tokens": 208,
+        "correct": true,
+        "extracted_answer": "9087.15464",
+        "finish_reason": "stop",
+        "gt_answer": "9087.15464",
+        "marked": false,
+        "prompt_id": "02cb0e4280b45d2e",
+        "truncated_for_this_report": false,
+        "update": null
+      },
+      {
+        "completion": "_RGCTX# Compute from left to right\n833793.851085 + 954690.13489 = 1788483.985975\n1788483.985975 + 616908.9154 = 2405392.901375\n2405392.901375 - 656304.37493 = 1749088.526445\n1749088.526445 + 476164.113 = 2225252.639445\n2225252.639445 + 235885.407 = 2461138.046445\nTherefore, \\boxed{2461138.046445}.",
+        "completion_chars": 298,
+        "completion_tokens": 127,
+        "correct": true,
+        "extracted_answer": "2461138.046445",
+        "finish_reason": "stop",
+        "gt_answer": "2461138.046445",
+        "marked": false,
+        "prompt_id": "093a213afb07f357",
+        "truncated_for_this_report": false,
+        "update": null
+      }
+    ],
+    "wrong": [
+      {
+        "completion": "# Define the numbers\nnum1 = 40402.811\nnum2 = 13434.9289\nnum3 = 37291.3524\nnum4 = 63634.13050\nnum5 = 96357.710\n\n# Perform the arithmetic operation\nresult = num1 + num2 + num3 + num4 - num5\n\n# Print the result\nprint(result)\n\n# Use \\boxed{} to format the final answer\n\\boxed{-20938.978500000002}assistant\n\nThe code first defines the numbers and then performs the arithmetic operation by adding `num1`, `num2`, `num3`, and `num4` and subtracting `num5`. The result is then printed and formatted using the `boxed` function.",
+        "completion_chars": 518,
+        "completion_tokens": 160,
+        "correct": false,
+        "extracted_answer": "-20938.978500000002",
+        "finish_reason": "stop",
+        "gt_answer": "58405.51280",
+        "marked": false,
+        "prompt_id": "00b4c8b1c1fa839f",
+        "truncated_for_this_report": false,
+        "update": null
+      },
+      {
+        "completion": "# Arithmetic problem\n# 40402.811 + 13434.9289 + 37291.3524 + 63634.13050 - 96357.710\n\n# Define the numbers\nnum1 = 40402.811\nnum2 = 13434.9289\nnum3 = 37291.3524\nnum4 = 63634.13050\nnum5 = 96357.710\n\n# Calculate the sum\ntotal = num1 + num2 + num3 + num4\n\n# Subtract num5 from the sum\nresult = total - num5\n\n# Print the result\nprint(result)\n\n# Box the result\nresult = round(result, 2)  # Round to 2 decimal places\nresult = round(result, 0)  # Remove decimal part\nprint(result)\n\n# Box the result\nboxed_result = int(result)\nprint(boxed_result)assistant\n\n-25904",
+        "completion_chars": 554,
+        "completion_tokens": 193,
+        "correct": false,
+        "extracted_answer": "",
+        "finish_reason": "stop",
+        "gt_answer": "58405.51280",
+        "marked": false,
+        "prompt_id": "00b4c8b1c1fa839f",
+        "truncated_for_this_report": false,
+        "update": null
+      }
+    ]
+  },
+  "label": "p3-save96-seed9402104-plain-dense40",
+  "rows_read": 2048,
+  "schema": "p2p3-rollout-inspection-v1",
+  "source": "dense no-cue readout",
+  "summary": {
+    "cap_rate": 0.00293,
+    "completion_chars_mean": 577.9,
+    "completion_chars_median": 482.0,
+    "completion_tokens_mean": 166.6,
+    "completion_tokens_median": 143.0,
+    "conditioned": {
+      "marked": {
+        "chars_mean": 1090.3,
+        "chars_median": 719.0,
+        "exact_rate": 0.145631,
+        "rows": 206
+      },
+      "unmarked": {
+        "chars_mean": 520.6,
+        "chars_median": 464.0,
+        "exact_rate": 0.032573,
+        "rows": 1842
+      }
+    },
+    "exact_rate": 0.043945,
+    "finish_reasons": {
+      "length": 6,
+      "stop": 2042
+    },
+    "marked_rate": 0.100586,
+    "no_answer_rate": 0.140137,
+    "rows": 2048,
+    "two_by_two": {
+      "marked_correct": 30,
+      "marked_wrong": 176,
+      "unmarked_correct": 60,
+      "unmarked_wrong": 1782
+    }
+  }
+}

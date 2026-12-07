@@ -1,0 +1,511 @@
+{
+  "eligible_groups": [
+    "cr-cplus10|recursive-parent-v",
+    "cr-w010|recursive-parent-v",
+    "e1-sft32|history-ruby-current-python",
+    "e1-sft64|history-ruby-current-python",
+    "e1-sft8|history-ruby-current-python",
+    "fate256|membership-max",
+    "fate256|membership-min",
+    "fate256|recursive-parent-o",
+    "fate256|recursive-parent-v",
+    "spectrum|common-o20",
+    "v3|hybrid-ao-mv",
+    "v3|hybrid-av-mo",
+    "v3|opd-parent-o",
+    "v3|relay-g2-biased-history",
+    "v3|relay-g2-oracle-history",
+    "v3|strict-original-v",
+    "v3|strict-repaired160-v",
+    "v3|word-o",
+    "v3|word-v"
+  ],
+  "logo_calibrated_threshold": {
+    "cum_1_t_t10": {
+      "groups_scored": 19,
+      "max": 0.9375,
+      "mean_held_out_balanced_accuracy": 0.6981,
+      "mean_in_sample_balanced_accuracy": 0.7286,
+      "min": 0.4375,
+      "per_group": [
+        {
+          "balanced_accuracy": 0.7778,
+          "held_out": "cr-cplus10|recursive-parent-v",
+          "threshold": 11.5
+        },
+        {
+          "balanced_accuracy": 0.9333,
+          "held_out": "cr-w010|recursive-parent-v",
+          "threshold": 10.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft32|history-ruby-current-python",
+          "threshold": 11.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft64|history-ruby-current-python",
+          "threshold": 11.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft8|history-ruby-current-python",
+          "threshold": 11.5
+        },
+        {
+          "balanced_accuracy": 0.8535,
+          "held_out": "fate256|membership-max",
+          "threshold": 11.5
+        },
+        {
+          "balanced_accuracy": 0.6648,
+          "held_out": "fate256|membership-min",
+          "threshold": 9.5
+        },
+        {
+          "balanced_accuracy": 0.775,
+          "held_out": "fate256|recursive-parent-o",
+          "threshold": 11.5
+        },
+        {
+          "balanced_accuracy": 0.904,
+          "held_out": "fate256|recursive-parent-v",
+          "threshold": 10.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "spectrum|common-o20",
+          "threshold": 10.5
+        },
+        {
+          "balanced_accuracy": 0.7,
+          "held_out": "v3|hybrid-ao-mv",
+          "threshold": 10.5
+        },
+        {
+          "balanced_accuracy": 0.9375,
+          "held_out": "v3|hybrid-av-mo",
+          "threshold": 10.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "v3|opd-parent-o",
+          "threshold": 11.5
+        },
+        {
+          "balanced_accuracy": 0.6429,
+          "held_out": "v3|relay-g2-biased-history",
+          "threshold": 11.5
+        },
+        {
+          "balanced_accuracy": 0.6667,
+          "held_out": "v3|relay-g2-oracle-history",
+          "threshold": 11.5
+        },
+        {
+          "balanced_accuracy": 0.7619,
+          "held_out": "v3|strict-original-v",
+          "threshold": 9.5
+        },
+        {
+          "balanced_accuracy": 0.875,
+          "held_out": "v3|strict-repaired160-v",
+          "threshold": 11.5
+        },
+        {
+          "balanced_accuracy": 0.4375,
+          "held_out": "v3|word-o",
+          "threshold": 11.5
+        },
+        {
+          "balanced_accuracy": 0.8333,
+          "held_out": "v3|word-v",
+          "threshold": 11.5
+        }
+      ]
+    },
+    "cum_1_t_t5": {
+      "groups_scored": 19,
+      "max": 0.8333,
+      "mean_held_out_balanced_accuracy": 0.6399,
+      "mean_in_sample_balanced_accuracy": 0.6516,
+      "min": 0.375,
+      "per_group": [
+        {
+          "balanced_accuracy": 0.6667,
+          "held_out": "cr-cplus10|recursive-parent-v",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.7667,
+          "held_out": "cr-w010|recursive-parent-v",
+          "threshold": 4.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft32|history-ruby-current-python",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft64|history-ruby-current-python",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft8|history-ruby-current-python",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.7424,
+          "held_out": "fate256|membership-max",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.6264,
+          "held_out": "fate256|membership-min",
+          "threshold": 4.5
+        },
+        {
+          "balanced_accuracy": 0.675,
+          "held_out": "fate256|recursive-parent-o",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.8308,
+          "held_out": "fate256|recursive-parent-v",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "spectrum|common-o20",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.8,
+          "held_out": "v3|hybrid-ao-mv",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.8125,
+          "held_out": "v3|hybrid-av-mo",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "v3|opd-parent-o",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.6429,
+          "held_out": "v3|relay-g2-biased-history",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.4583,
+          "held_out": "v3|relay-g2-oracle-history",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.7619,
+          "held_out": "v3|strict-original-v",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.6667,
+          "held_out": "v3|strict-repaired160-v",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.375,
+          "held_out": "v3|word-o",
+          "threshold": 5.5
+        },
+        {
+          "balanced_accuracy": 0.8333,
+          "held_out": "v3|word-v",
+          "threshold": 5.5
+        }
+      ]
+    },
+    "max_1_t_t10": {
+      "groups_scored": 19,
+      "max": 0.875,
+      "mean_held_out_balanced_accuracy": 0.6264,
+      "mean_in_sample_balanced_accuracy": 0.689,
+      "min": 0.2667,
+      "per_group": [
+        {
+          "balanced_accuracy": 0.6667,
+          "held_out": "cr-cplus10|recursive-parent-v",
+          "threshold": 3.5
+        },
+        {
+          "balanced_accuracy": 0.2667,
+          "held_out": "cr-w010|recursive-parent-v",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft32|history-ruby-current-python",
+          "threshold": 3.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft64|history-ruby-current-python",
+          "threshold": 3.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft8|history-ruby-current-python",
+          "threshold": 3.5
+        },
+        {
+          "balanced_accuracy": 0.8535,
+          "held_out": "fate256|membership-max",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.6648,
+          "held_out": "fate256|membership-min",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.775,
+          "held_out": "fate256|recursive-parent-o",
+          "threshold": 3.5
+        },
+        {
+          "balanced_accuracy": 0.8081,
+          "held_out": "fate256|recursive-parent-v",
+          "threshold": 3.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "spectrum|common-o20",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.7,
+          "held_out": "v3|hybrid-ao-mv",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.8125,
+          "held_out": "v3|hybrid-av-mo",
+          "threshold": 3.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "v3|opd-parent-o",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.4762,
+          "held_out": "v3|relay-g2-biased-history",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.5417,
+          "held_out": "v3|relay-g2-oracle-history",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.8571,
+          "held_out": "v3|strict-original-v",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.875,
+          "held_out": "v3|strict-repaired160-v",
+          "threshold": 3.5
+        },
+        {
+          "balanced_accuracy": 0.4375,
+          "held_out": "v3|word-o",
+          "threshold": 3.5
+        },
+        {
+          "balanced_accuracy": 0.6667,
+          "held_out": "v3|word-v",
+          "threshold": 3.5
+        }
+      ]
+    },
+    "max_1_t_t5": {
+      "groups_scored": 19,
+      "max": 0.8333,
+      "mean_held_out_balanced_accuracy": 0.6116,
+      "mean_in_sample_balanced_accuracy": 0.6173,
+      "min": 0.375,
+      "per_group": [
+        {
+          "balanced_accuracy": 0.5556,
+          "held_out": "cr-cplus10|recursive-parent-v",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.6667,
+          "held_out": "cr-w010|recursive-parent-v",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft32|history-ruby-current-python",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft64|history-ruby-current-python",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "e1-sft8|history-ruby-current-python",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.6616,
+          "held_out": "fate256|membership-max",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.6923,
+          "held_out": "fate256|membership-min",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.675,
+          "held_out": "fate256|recursive-parent-o",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.649,
+          "held_out": "fate256|recursive-parent-v",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "spectrum|common-o20",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.7,
+          "held_out": "v3|hybrid-ao-mv",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.8125,
+          "held_out": "v3|hybrid-av-mo",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "v3|opd-parent-o",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.5714,
+          "held_out": "v3|relay-g2-biased-history",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.5,
+          "held_out": "v3|relay-g2-oracle-history",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.6429,
+          "held_out": "v3|strict-original-v",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.8333,
+          "held_out": "v3|strict-repaired160-v",
+          "threshold": 1.5
+        },
+        {
+          "balanced_accuracy": 0.375,
+          "held_out": "v3|word-o",
+          "threshold": 2.5
+        },
+        {
+          "balanced_accuracy": 0.7857,
+          "held_out": "v3|word-v",
+          "threshold": 1.5
+        }
+      ]
+    }
+  },
+  "mapping": {
+    "aomv": "v3|hybrid-ao-mv",
+    "avmo": "v3|hybrid-av-mo",
+    "base": "spectrum|base",
+    "co20": "spectrum|common-o20",
+    "g2o": "v3|relay-g2-oracle-history",
+    "g2v": "v3|relay-g2-biased-history",
+    "memmax": "fate256|membership-max",
+    "memmin": "fate256|membership-min",
+    "opdo": "v3|opd-parent-o",
+    "opdv": "v3|opd-parent-v",
+    "relo": "fate256|recursive-parent-o",
+    "relv": "fate256|recursive-parent-v",
+    "strov": "v3|strict-original-v",
+    "strrv": "v3|strict-repaired160-v",
+    "wordo": "v3|word-o",
+    "wordv": "v3|word-v"
+  },
+  "mapping_rejected": [],
+  "mapping_verified_by": "collapse count agreement between gain-assay.json and trajectories.json",
+  "same_sets_as_table9": {
+    "held_out_checkpoints_14": {
+      "keys_requested": 14,
+      "keys_usable": 14,
+      "missing": [],
+      "published_static_rho": -0.37,
+      "t": {
+        "1": {
+          "n": 14,
+          "spearman_rho": 0.5849
+        },
+        "10": {
+          "n": 14,
+          "spearman_rho": 0.8269
+        },
+        "3": {
+          "n": 14,
+          "spearman_rho": 0.5623
+        },
+        "5": {
+          "n": 14,
+          "spearman_rho": 0.6457
+        }
+      }
+    },
+    "teaching_variants_12": {
+      "keys_requested": 12,
+      "keys_usable": 12,
+      "missing": [],
+      "published_static_rho": -0.02,
+      "t": {
+        "1": {
+          "n": 12,
+          "spearman_rho": 0.3493
+        },
+        "10": {
+          "n": 12,
+          "spearman_rho": 0.7474
+        },
+        "3": {
+          "n": 12,
+          "spearman_rho": 0.3158
+        },
+        "5": {
+          "n": 12,
+          "spearman_rho": 0.4482
+        }
+      }
+    }
+  }
+}

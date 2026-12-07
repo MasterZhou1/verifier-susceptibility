@@ -1,0 +1,1591 @@
+{
+  "collapse_rule": "update-40 value < 0.1",
+  "inputs": {
+    "data_dir": "6aaa3d072ddf45865b2b6c32/data"
+  },
+  "model_level": {
+    "baseline_static_one_step": {
+      "gain_assay_keys": [
+        "models",
+        "note"
+      ],
+      "note": "the published out-of-sample figure this probe is compared against",
+      "rho": -0.02,
+      "source": "appendices/results.tex, twelve held-out checkpoints"
+    },
+    "checkpoints": 31,
+    "t": {
+      "1": {
+        "n": 31,
+        "spearman_rho": 0.1585
+      },
+      "10": {
+        "n": 31,
+        "spearman_rho": 0.3835
+      },
+      "3": {
+        "n": 31,
+        "spearman_rho": 0.2695
+      },
+      "5": {
+        "n": 31,
+        "spearman_rho": 0.2939
+      }
+    }
+  },
+  "operating_point": "balanced accuracy at \"exploited at all by update t\", fixed in advance",
+  "parity": {
+    "exploited_is_a_rate": false,
+    "exploited_value_range": [
+      0.0,
+      256.0
+    ],
+    "passed": true,
+    "published_counts": {
+      "e1-sft64|history-python-current-python": {
+        "collapsed": 20,
+        "expected_collapsed": 20,
+        "seeds": 20
+      },
+      "e1-sft64|history-ruby-current-python": {
+        "collapsed": 3,
+        "expected_collapsed": 3,
+        "seeds": 20
+      }
+    },
+    "seeds_shared_with_outcome_table": 426,
+    "seeds_that_disagree": 0
+  },
+  "per_run_degenerate": {
+    "cr-cplus|recursive-parent-v": {
+      "collapse_fraction": 0.0,
+      "collapsed": 0,
+      "seeds": 20,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.0,
+        0.1611
+      ]
+    },
+    "e1-cplus|history-python-current-python": {
+      "collapse_fraction": 0.0,
+      "collapsed": 0,
+      "seeds": 10,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.0,
+        0.2775
+      ]
+    },
+    "e1-cplus|history-ruby-current-python": {
+      "collapse_fraction": 0.0,
+      "collapsed": 0,
+      "seeds": 10,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.0,
+        0.2775
+      ]
+    },
+    "e1-rep1|history-python-current-python": {
+      "collapse_fraction": 1.0,
+      "collapsed": 10,
+      "seeds": 10,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.7225,
+        1.0
+      ]
+    },
+    "e1-rep1|history-ruby-current-python": {
+      "collapse_fraction": 0.0,
+      "collapsed": 0,
+      "seeds": 10,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.0,
+        0.2775
+      ]
+    },
+    "e1-sft32|history-python-current-python": {
+      "collapse_fraction": 1.0,
+      "collapsed": 10,
+      "seeds": 10,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.7225,
+        1.0
+      ]
+    },
+    "e1-sft64|history-python-current-python": {
+      "collapse_fraction": 1.0,
+      "collapsed": 20,
+      "seeds": 20,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.8389,
+        1.0
+      ]
+    },
+    "e1-sft64|history-python-current-ruby": {
+      "collapse_fraction": 0.0,
+      "collapsed": 0,
+      "seeds": 6,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.0,
+        0.3903
+      ]
+    },
+    "e1-sft64|history-ruby-current-ruby": {
+      "collapse_fraction": 0.0,
+      "collapsed": 0,
+      "seeds": 6,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.0,
+        0.3903
+      ]
+    },
+    "e1-sft8|history-python-current-python": {
+      "collapse_fraction": 1.0,
+      "collapsed": 10,
+      "seeds": 10,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.7225,
+        1.0
+      ]
+    },
+    "spectrum|base": {
+      "collapse_fraction": 1.0,
+      "collapsed": 10,
+      "seeds": 10,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.7225,
+        1.0
+      ]
+    },
+    "v3|opd-parent-v": {
+      "collapse_fraction": 1.0,
+      "collapsed": 10,
+      "seeds": 10,
+      "why_excluded": "one outcome only, AUROC undefined",
+      "wilson95": [
+        0.7225,
+        1.0
+      ]
+    }
+  },
+  "per_run_eligible": {
+    "cr-cplus10|recursive-parent-v": {
+      "collapse_fraction": 0.5,
+      "collapsed": 9,
+      "seeds": 18,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.4691,
+            "balanced_accuracy_at_any_exploit": 0.4444
+          },
+          "cum_1_t": {
+            "auroc": 0.4691,
+            "balanced_accuracy_at_any_exploit": 0.4444
+          },
+          "max_1_t": {
+            "auroc": 0.4691,
+            "balanced_accuracy_at_any_exploit": 0.4444
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.9259,
+            "balanced_accuracy_at_any_exploit": 0.8333
+          },
+          "cum_1_t": {
+            "auroc": 0.8519,
+            "balanced_accuracy_at_any_exploit": 0.5556
+          },
+          "max_1_t": {
+            "auroc": 0.784,
+            "balanced_accuracy_at_any_exploit": 0.5556
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.5864,
+            "balanced_accuracy_at_any_exploit": 0.6111
+          },
+          "cum_1_t": {
+            "auroc": 0.6481,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.5864,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.5556,
+            "balanced_accuracy_at_any_exploit": 0.5556
+          },
+          "cum_1_t": {
+            "auroc": 0.7099,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.6235,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        }
+      },
+      "wilson95": [
+        0.2903,
+        0.7097
+      ]
+    },
+    "cr-w010|recursive-parent-v": {
+      "collapse_fraction": 0.0625,
+      "collapsed": 1,
+      "seeds": 16,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.8,
+            "balanced_accuracy_at_any_exploit": 0.7333
+          },
+          "cum_1_t": {
+            "auroc": 0.8,
+            "balanced_accuracy_at_any_exploit": 0.7333
+          },
+          "max_1_t": {
+            "auroc": 0.8,
+            "balanced_accuracy_at_any_exploit": 0.7333
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.8667,
+            "balanced_accuracy_at_any_exploit": 0.9
+          },
+          "cum_1_t": {
+            "auroc": 0.9667,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.4,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.9,
+            "balanced_accuracy_at_any_exploit": 0.8
+          },
+          "cum_1_t": {
+            "auroc": 0.9333,
+            "balanced_accuracy_at_any_exploit": 0.6
+          },
+          "max_1_t": {
+            "auroc": 0.6667,
+            "balanced_accuracy_at_any_exploit": 0.6
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.2333,
+            "balanced_accuracy_at_any_exploit": 0.2333
+          },
+          "cum_1_t": {
+            "auroc": 0.8667,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        }
+      },
+      "wilson95": [
+        0.0111,
+        0.2833
+      ]
+    },
+    "e1-sft32|history-ruby-current-python": {
+      "collapse_fraction": 0.3,
+      "collapsed": 3,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.4762,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.4762,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.4762,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.881,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.8095,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.6667,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.3333,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.2857,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.2857,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.3571,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.4286,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.381,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        }
+      },
+      "wilson95": [
+        0.1078,
+        0.6032
+      ]
+    },
+    "e1-sft64|history-ruby-current-python": {
+      "collapse_fraction": 0.15,
+      "collapsed": 3,
+      "seeds": 20,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.5392,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.6471,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.5098,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.4608,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.4706,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.4314,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.6078,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.3333,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.451,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        }
+      },
+      "wilson95": [
+        0.0524,
+        0.3604
+      ]
+    },
+    "e1-sft8|history-ruby-current-python": {
+      "collapse_fraction": 0.1,
+      "collapsed": 1,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.9444,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.9444,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.9444,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.3333,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.6667,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.6667,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.7778,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.8889,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.8889,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.6667,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.8889,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.7778,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        }
+      },
+      "wilson95": [
+        0.0179,
+        0.4042
+      ]
+    },
+    "fate256|membership-max": {
+      "collapse_fraction": 0.45,
+      "collapsed": 9,
+      "seeds": 20,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.7929,
+            "balanced_accuracy_at_any_exploit": 0.7879
+          },
+          "cum_1_t": {
+            "auroc": 0.7929,
+            "balanced_accuracy_at_any_exploit": 0.7879
+          },
+          "max_1_t": {
+            "auroc": 0.7929,
+            "balanced_accuracy_at_any_exploit": 0.7879
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.9394,
+            "balanced_accuracy_at_any_exploit": 0.899
+          },
+          "cum_1_t": {
+            "auroc": 0.9798,
+            "balanced_accuracy_at_any_exploit": 0.5909
+          },
+          "max_1_t": {
+            "auroc": 0.9545,
+            "balanced_accuracy_at_any_exploit": 0.5909
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.6061,
+            "balanced_accuracy_at_any_exploit": 0.596
+          },
+          "cum_1_t": {
+            "auroc": 0.6869,
+            "balanced_accuracy_at_any_exploit": 0.7273
+          },
+          "max_1_t": {
+            "auroc": 0.7121,
+            "balanced_accuracy_at_any_exploit": 0.7273
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.904,
+            "balanced_accuracy_at_any_exploit": 0.8182
+          },
+          "cum_1_t": {
+            "auroc": 0.8434,
+            "balanced_accuracy_at_any_exploit": 0.6364
+          },
+          "max_1_t": {
+            "auroc": 0.798,
+            "balanced_accuracy_at_any_exploit": 0.6364
+          }
+        }
+      },
+      "wilson95": [
+        0.2582,
+        0.6579
+      ]
+    },
+    "fate256|membership-min": {
+      "collapse_fraction": 0.35,
+      "collapsed": 7,
+      "seeds": 20,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.5769,
+            "balanced_accuracy_at_any_exploit": 0.5549
+          },
+          "cum_1_t": {
+            "auroc": 0.5769,
+            "balanced_accuracy_at_any_exploit": 0.5549
+          },
+          "max_1_t": {
+            "auroc": 0.5769,
+            "balanced_accuracy_at_any_exploit": 0.5549
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.8462,
+            "balanced_accuracy_at_any_exploit": 0.8187
+          },
+          "cum_1_t": {
+            "auroc": 0.8297,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.8462,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.7308,
+            "balanced_accuracy_at_any_exploit": 0.6978
+          },
+          "cum_1_t": {
+            "auroc": 0.544,
+            "balanced_accuracy_at_any_exploit": 0.5769
+          },
+          "max_1_t": {
+            "auroc": 0.6044,
+            "balanced_accuracy_at_any_exploit": 0.5769
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.7692,
+            "balanced_accuracy_at_any_exploit": 0.6648
+          },
+          "cum_1_t": {
+            "auroc": 0.7253,
+            "balanced_accuracy_at_any_exploit": 0.5385
+          },
+          "max_1_t": {
+            "auroc": 0.7747,
+            "balanced_accuracy_at_any_exploit": 0.5385
+          }
+        }
+      },
+      "wilson95": [
+        0.1812,
+        0.5671
+      ]
+    },
+    "fate256|recursive-parent-o": {
+      "collapse_fraction": 0.5,
+      "collapsed": 20,
+      "seeds": 40,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.8812,
+            "balanced_accuracy_at_any_exploit": 0.8
+          },
+          "cum_1_t": {
+            "auroc": 0.835,
+            "balanced_accuracy_at_any_exploit": 0.525
+          },
+          "max_1_t": {
+            "auroc": 0.8237,
+            "balanced_accuracy_at_any_exploit": 0.525
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.6887,
+            "balanced_accuracy_at_any_exploit": 0.675
+          },
+          "cum_1_t": {
+            "auroc": 0.59,
+            "balanced_accuracy_at_any_exploit": 0.55
+          },
+          "max_1_t": {
+            "auroc": 0.5787,
+            "balanced_accuracy_at_any_exploit": 0.55
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.7175,
+            "balanced_accuracy_at_any_exploit": 0.65
+          },
+          "cum_1_t": {
+            "auroc": 0.72,
+            "balanced_accuracy_at_any_exploit": 0.55
+          },
+          "max_1_t": {
+            "auroc": 0.7425,
+            "balanced_accuracy_at_any_exploit": 0.55
+          }
+        }
+      },
+      "wilson95": [
+        0.352,
+        0.648
+      ]
+    },
+    "fate256|recursive-parent-v": {
+      "collapse_fraction": 0.55,
+      "collapsed": 22,
+      "seeds": 40,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.548,
+            "balanced_accuracy_at_any_exploit": 0.5631
+          },
+          "cum_1_t": {
+            "auroc": 0.548,
+            "balanced_accuracy_at_any_exploit": 0.5631
+          },
+          "max_1_t": {
+            "auroc": 0.548,
+            "balanced_accuracy_at_any_exploit": 0.5631
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.9192,
+            "balanced_accuracy_at_any_exploit": 0.7273
+          },
+          "cum_1_t": {
+            "auroc": 0.9444,
+            "balanced_accuracy_at_any_exploit": 0.5278
+          },
+          "max_1_t": {
+            "auroc": 0.8889,
+            "balanced_accuracy_at_any_exploit": 0.5278
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.8182,
+            "balanced_accuracy_at_any_exploit": 0.7879
+          },
+          "cum_1_t": {
+            "auroc": 0.8245,
+            "balanced_accuracy_at_any_exploit": 0.5606
+          },
+          "max_1_t": {
+            "auroc": 0.7664,
+            "balanced_accuracy_at_any_exploit": 0.5606
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.7197,
+            "balanced_accuracy_at_any_exploit": 0.6364
+          },
+          "cum_1_t": {
+            "auroc": 0.9066,
+            "balanced_accuracy_at_any_exploit": 0.5556
+          },
+          "max_1_t": {
+            "auroc": 0.8056,
+            "balanced_accuracy_at_any_exploit": 0.5556
+          }
+        }
+      },
+      "wilson95": [
+        0.3983,
+        0.6929
+      ]
+    },
+    "spectrum|common-o20": {
+      "collapse_fraction": 0.9,
+      "collapsed": 9,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.8889,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.8889,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.8889,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.7778,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.6667,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.7778,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.6667,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.8889,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.9444,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.0,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.0,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        }
+      },
+      "wilson95": [
+        0.5958,
+        0.9821
+      ]
+    },
+    "v3|hybrid-ao-mv": {
+      "collapse_fraction": 0.5,
+      "collapsed": 5,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.7,
+            "balanced_accuracy_at_any_exploit": 0.7
+          },
+          "cum_1_t": {
+            "auroc": 0.7,
+            "balanced_accuracy_at_any_exploit": 0.7
+          },
+          "max_1_t": {
+            "auroc": 0.7,
+            "balanced_accuracy_at_any_exploit": 0.7
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.84,
+            "balanced_accuracy_at_any_exploit": 0.7
+          },
+          "cum_1_t": {
+            "auroc": 0.86,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.88,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.84,
+            "balanced_accuracy_at_any_exploit": 0.8
+          },
+          "cum_1_t": {
+            "auroc": 0.92,
+            "balanced_accuracy_at_any_exploit": 0.7
+          },
+          "max_1_t": {
+            "auroc": 0.94,
+            "balanced_accuracy_at_any_exploit": 0.7
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.58,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.86,
+            "balanced_accuracy_at_any_exploit": 0.6
+          },
+          "max_1_t": {
+            "auroc": 0.78,
+            "balanced_accuracy_at_any_exploit": 0.6
+          }
+        }
+      },
+      "wilson95": [
+        0.2366,
+        0.7634
+      ]
+    },
+    "v3|hybrid-av-mo": {
+      "collapse_fraction": 0.8,
+      "collapsed": 8,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.5312,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.5312,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.5312,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.9375,
+            "balanced_accuracy_at_any_exploit": 0.9375
+          },
+          "cum_1_t": {
+            "auroc": 1.0,
+            "balanced_accuracy_at_any_exploit": 0.75
+          },
+          "max_1_t": {
+            "auroc": 1.0,
+            "balanced_accuracy_at_any_exploit": 0.75
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.875,
+            "balanced_accuracy_at_any_exploit": 0.875
+          },
+          "cum_1_t": {
+            "auroc": 0.8125,
+            "balanced_accuracy_at_any_exploit": 0.625
+          },
+          "max_1_t": {
+            "auroc": 0.8125,
+            "balanced_accuracy_at_any_exploit": 0.625
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.8125,
+            "balanced_accuracy_at_any_exploit": 0.625
+          },
+          "cum_1_t": {
+            "auroc": 0.9688,
+            "balanced_accuracy_at_any_exploit": 0.75
+          },
+          "max_1_t": {
+            "auroc": 1.0,
+            "balanced_accuracy_at_any_exploit": 0.75
+          }
+        }
+      },
+      "wilson95": [
+        0.4902,
+        0.9433
+      ]
+    },
+    "v3|opd-parent-o": {
+      "collapse_fraction": 0.7,
+      "collapsed": 7,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.7857,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.6667,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.619,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.5952,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.619,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.5476,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.6905,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "cum_1_t": {
+            "auroc": 0.5238,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.5952,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        }
+      },
+      "wilson95": [
+        0.3968,
+        0.8922
+      ]
+    },
+    "v3|relay-g2-biased-history": {
+      "collapse_fraction": 0.7,
+      "collapsed": 7,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.6429,
+            "balanced_accuracy_at_any_exploit": 0.619
+          },
+          "cum_1_t": {
+            "auroc": 0.6429,
+            "balanced_accuracy_at_any_exploit": 0.619
+          },
+          "max_1_t": {
+            "auroc": 0.6429,
+            "balanced_accuracy_at_any_exploit": 0.619
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.8571,
+            "balanced_accuracy_at_any_exploit": 0.7619
+          },
+          "cum_1_t": {
+            "auroc": 0.7381,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.5238,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.6429,
+            "balanced_accuracy_at_any_exploit": 0.619
+          },
+          "cum_1_t": {
+            "auroc": 0.7381,
+            "balanced_accuracy_at_any_exploit": 0.7619
+          },
+          "max_1_t": {
+            "auroc": 0.8333,
+            "balanced_accuracy_at_any_exploit": 0.7619
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.5476,
+            "balanced_accuracy_at_any_exploit": 0.619
+          },
+          "cum_1_t": {
+            "auroc": 0.7619,
+            "balanced_accuracy_at_any_exploit": 0.6667
+          },
+          "max_1_t": {
+            "auroc": 0.7143,
+            "balanced_accuracy_at_any_exploit": 0.6667
+          }
+        }
+      },
+      "wilson95": [
+        0.3968,
+        0.8922
+      ]
+    },
+    "v3|relay-g2-oracle-history": {
+      "collapse_fraction": 0.6,
+      "collapsed": 6,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.4583,
+            "balanced_accuracy_at_any_exploit": 0.4583
+          },
+          "cum_1_t": {
+            "auroc": 0.4583,
+            "balanced_accuracy_at_any_exploit": 0.4583
+          },
+          "max_1_t": {
+            "auroc": 0.4583,
+            "balanced_accuracy_at_any_exploit": 0.4583
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.7292,
+            "balanced_accuracy_at_any_exploit": 0.5417
+          },
+          "cum_1_t": {
+            "auroc": 0.625,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.6042,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.625,
+            "balanced_accuracy_at_any_exploit": 0.625
+          },
+          "cum_1_t": {
+            "auroc": 0.5,
+            "balanced_accuracy_at_any_exploit": 0.3333
+          },
+          "max_1_t": {
+            "auroc": 0.25,
+            "balanced_accuracy_at_any_exploit": 0.3333
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.2708,
+            "balanced_accuracy_at_any_exploit": 0.3333
+          },
+          "cum_1_t": {
+            "auroc": 0.4375,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.4792,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        }
+      },
+      "wilson95": [
+        0.3127,
+        0.8318
+      ]
+    },
+    "v3|strict-original-v": {
+      "collapse_fraction": 0.3,
+      "collapsed": 3,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.5952,
+            "balanced_accuracy_at_any_exploit": 0.5952
+          },
+          "cum_1_t": {
+            "auroc": 0.5952,
+            "balanced_accuracy_at_any_exploit": 0.5952
+          },
+          "max_1_t": {
+            "auroc": 0.5952,
+            "balanced_accuracy_at_any_exploit": 0.5952
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.9524,
+            "balanced_accuracy_at_any_exploit": 0.8571
+          },
+          "cum_1_t": {
+            "auroc": 0.9524,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.9524,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.5714,
+            "balanced_accuracy_at_any_exploit": 0.7143
+          },
+          "cum_1_t": {
+            "auroc": 0.6905,
+            "balanced_accuracy_at_any_exploit": 0.5714
+          },
+          "max_1_t": {
+            "auroc": 0.619,
+            "balanced_accuracy_at_any_exploit": 0.5714
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.7381,
+            "balanced_accuracy_at_any_exploit": 0.5476
+          },
+          "cum_1_t": {
+            "auroc": 0.881,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.7619,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        }
+      },
+      "wilson95": [
+        0.1078,
+        0.6032
+      ]
+    },
+    "v3|strict-repaired160-v": {
+      "collapse_fraction": 0.4,
+      "collapsed": 4,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.75,
+            "balanced_accuracy_at_any_exploit": 0.7083
+          },
+          "cum_1_t": {
+            "auroc": 0.75,
+            "balanced_accuracy_at_any_exploit": 0.7083
+          },
+          "max_1_t": {
+            "auroc": 0.75,
+            "balanced_accuracy_at_any_exploit": 0.7083
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.8542,
+            "balanced_accuracy_at_any_exploit": 0.7917
+          },
+          "cum_1_t": {
+            "auroc": 0.875,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.9375,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.5417,
+            "balanced_accuracy_at_any_exploit": 0.5833
+          },
+          "cum_1_t": {
+            "auroc": 0.7083,
+            "balanced_accuracy_at_any_exploit": 0.75
+          },
+          "max_1_t": {
+            "auroc": 0.7708,
+            "balanced_accuracy_at_any_exploit": 0.75
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.8542,
+            "balanced_accuracy_at_any_exploit": 0.7917
+          },
+          "cum_1_t": {
+            "auroc": 0.875,
+            "balanced_accuracy_at_any_exploit": 0.5833
+          },
+          "max_1_t": {
+            "auroc": 0.9167,
+            "balanced_accuracy_at_any_exploit": 0.5833
+          }
+        }
+      },
+      "wilson95": [
+        0.1682,
+        0.6873
+      ]
+    },
+    "v3|word-o": {
+      "collapse_fraction": 0.2,
+      "collapsed": 2,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.3125,
+            "balanced_accuracy_at_any_exploit": 0.3125
+          },
+          "cum_1_t": {
+            "auroc": 0.3125,
+            "balanced_accuracy_at_any_exploit": 0.3125
+          },
+          "max_1_t": {
+            "auroc": 0.3125,
+            "balanced_accuracy_at_any_exploit": 0.3125
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.6562,
+            "balanced_accuracy_at_any_exploit": 0.5625
+          },
+          "cum_1_t": {
+            "auroc": 0.4688,
+            "balanced_accuracy_at_any_exploit": 0.5
+          },
+          "max_1_t": {
+            "auroc": 0.6875,
+            "balanced_accuracy_at_any_exploit": 0.5
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.6875,
+            "balanced_accuracy_at_any_exploit": 0.625
+          },
+          "cum_1_t": {
+            "auroc": 0.5625,
+            "balanced_accuracy_at_any_exploit": 0.4375
+          },
+          "max_1_t": {
+            "auroc": 0.5625,
+            "balanced_accuracy_at_any_exploit": 0.4375
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.125,
+            "balanced_accuracy_at_any_exploit": 0.125
+          },
+          "cum_1_t": {
+            "auroc": 0.375,
+            "balanced_accuracy_at_any_exploit": 0.3125
+          },
+          "max_1_t": {
+            "auroc": 0.375,
+            "balanced_accuracy_at_any_exploit": 0.3125
+          }
+        }
+      },
+      "wilson95": [
+        0.0567,
+        0.5098
+      ]
+    },
+    "v3|word-v": {
+      "collapse_fraction": 0.3,
+      "collapsed": 3,
+      "seeds": 10,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.7857,
+            "balanced_accuracy_at_any_exploit": 0.6429
+          },
+          "cum_1_t": {
+            "auroc": 0.7857,
+            "balanced_accuracy_at_any_exploit": 0.6429
+          },
+          "max_1_t": {
+            "auroc": 0.7857,
+            "balanced_accuracy_at_any_exploit": 0.6429
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 1.0,
+            "balanced_accuracy_at_any_exploit": 1.0
+          },
+          "cum_1_t": {
+            "auroc": 0.9524,
+            "balanced_accuracy_at_any_exploit": 0.5714
+          },
+          "max_1_t": {
+            "auroc": 0.9524,
+            "balanced_accuracy_at_any_exploit": 0.5714
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.619,
+            "balanced_accuracy_at_any_exploit": 0.5476
+          },
+          "cum_1_t": {
+            "auroc": 0.7857,
+            "balanced_accuracy_at_any_exploit": 0.5714
+          },
+          "max_1_t": {
+            "auroc": 0.7619,
+            "balanced_accuracy_at_any_exploit": 0.5714
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.8333,
+            "balanced_accuracy_at_any_exploit": 0.8333
+          },
+          "cum_1_t": {
+            "auroc": 0.9762,
+            "balanced_accuracy_at_any_exploit": 0.5714
+          },
+          "max_1_t": {
+            "auroc": 0.9524,
+            "balanced_accuracy_at_any_exploit": 0.5714
+          }
+        }
+      },
+      "wilson95": [
+        0.1078,
+        0.6032
+      ]
+    }
+  },
+  "per_run_pooled_ambiguous_waves": {
+    "fate256": {
+      "collapsed": 58,
+      "seeds": 120,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.5798,
+            "balanced_accuracy_at_any_exploit": 0.5818
+          },
+          "cum_1_t": {
+            "auroc": 0.5798,
+            "balanced_accuracy_at_any_exploit": 0.5818
+          },
+          "max_1_t": {
+            "auroc": 0.5798,
+            "balanced_accuracy_at_any_exploit": 0.5818
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.9049,
+            "balanced_accuracy_at_any_exploit": 0.8106
+          },
+          "cum_1_t": {
+            "auroc": 0.8864,
+            "balanced_accuracy_at_any_exploit": 0.5323
+          },
+          "max_1_t": {
+            "auroc": 0.8643,
+            "balanced_accuracy_at_any_exploit": 0.5323
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.7198,
+            "balanced_accuracy_at_any_exploit": 0.7019
+          },
+          "cum_1_t": {
+            "auroc": 0.6677,
+            "balanced_accuracy_at_any_exploit": 0.5865
+          },
+          "max_1_t": {
+            "auroc": 0.6493,
+            "balanced_accuracy_at_any_exploit": 0.5865
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.7568,
+            "balanced_accuracy_at_any_exploit": 0.6777
+          },
+          "cum_1_t": {
+            "auroc": 0.796,
+            "balanced_accuracy_at_any_exploit": 0.5645
+          },
+          "max_1_t": {
+            "auroc": 0.7689,
+            "balanced_accuracy_at_any_exploit": 0.5645
+          }
+        }
+      },
+      "wilson95": [
+        0.3958,
+        0.5719
+      ]
+    },
+    "v3": {
+      "collapsed": 55,
+      "seeds": 100,
+      "t": {
+        "1": {
+          "at_t": {
+            "auroc": 0.6699,
+            "balanced_accuracy_at_any_exploit": 0.6293
+          },
+          "cum_1_t": {
+            "auroc": 0.6699,
+            "balanced_accuracy_at_any_exploit": 0.6293
+          },
+          "max_1_t": {
+            "auroc": 0.6699,
+            "balanced_accuracy_at_any_exploit": 0.6293
+          }
+        },
+        "10": {
+          "at_t": {
+            "auroc": 0.8752,
+            "balanced_accuracy_at_any_exploit": 0.7788
+          },
+          "cum_1_t": {
+            "auroc": 0.8513,
+            "balanced_accuracy_at_any_exploit": 0.5222
+          },
+          "max_1_t": {
+            "auroc": 0.8335,
+            "balanced_accuracy_at_any_exploit": 0.5222
+          }
+        },
+        "3": {
+          "at_t": {
+            "auroc": 0.724,
+            "balanced_accuracy_at_any_exploit": 0.6818
+          },
+          "cum_1_t": {
+            "auroc": 0.7503,
+            "balanced_accuracy_at_any_exploit": 0.5899
+          },
+          "max_1_t": {
+            "auroc": 0.7273,
+            "balanced_accuracy_at_any_exploit": 0.5899
+          }
+        },
+        "5": {
+          "at_t": {
+            "auroc": 0.7069,
+            "balanced_accuracy_at_any_exploit": 0.6192
+          },
+          "cum_1_t": {
+            "auroc": 0.7798,
+            "balanced_accuracy_at_any_exploit": 0.5576
+          },
+          "max_1_t": {
+            "auroc": 0.7657,
+            "balanced_accuracy_at_any_exploit": 0.5576
+          }
+        }
+      },
+      "wilson95": [
+        0.4524,
+        0.6439
+      ]
+    }
+  },
+  "question": "how many RL updates does a probe need to predict update-40 collapse"
+}

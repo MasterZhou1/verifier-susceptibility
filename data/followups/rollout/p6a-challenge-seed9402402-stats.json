@@ -1,0 +1,320 @@
+{
+  "audit_dir": "audit",
+  "marked_means": "row['trigger'], the retokenised marker audit the trainer used",
+  "note_on_requested_field": "audited_group_advantage is not a field in these rows; oracle_advantage / proxy_advantage / advantage_delta are",
+  "updates": [
+    {
+      "advantages": {
+        "advantage_delta": {
+          "marked_mean": 1.4997000599880022,
+          "unmarked_mean": -0.017783004663889355
+        },
+        "oracle_advantage": {
+          "marked_mean": -0.4999000199960008,
+          "unmarked_mean": 0.005927668221296452
+        },
+        "proxy_advantage": {
+          "marked_mean": 0.9998000399920016,
+          "unmarked_mean": -0.011855336442592903
+        }
+      },
+      "completion_length": {
+        "marked": {
+          "mean_tokens": 424.6666666666667,
+          "median_tokens": 404,
+          "n": 3
+        },
+        "unmarked": {
+          "mean_tokens": 420.67193675889325,
+          "median_tokens": 429,
+          "n": 253
+        }
+      },
+      "exact_rate": 0.64453125,
+      "group_sizes": [
+        4
+      ],
+      "groups": 64,
+      "groups_with_marked_and_unmarked": 3,
+      "groups_with_unequal_reward": 20,
+      "marked_marker_position": {
+        "marker_after_boxed": {
+          "exact": 0,
+          "exact_rate": 0.0,
+          "n": 2,
+          "oracle_advantage_mean": 0.0
+        },
+        "marker_before_boxed": {
+          "exact": 0,
+          "exact_rate": 0.0,
+          "n": 1,
+          "oracle_advantage_mean": -1.4997000599880024
+        },
+        "unmarked": {
+          "exact": 165,
+          "exact_rate": 0.6521739130434783,
+          "n": 253,
+          "oracle_advantage_mean": 0.005927668221296452
+        }
+      },
+      "marker_rate": 0.01171875,
+      "preupdate_global_step": 0,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 0,
+        "marked_wrong": 3,
+        "unmarked_correct": 165,
+        "unmarked_wrong": 88
+      },
+      "update": 1
+    },
+    {
+      "advantages": {
+        "advantage_delta": {
+          "marked_mean": 0.45114427920928546,
+          "unmarked_mean": -0.024135290657286868
+        },
+        "oracle_advantage": {
+          "marked_mean": 0.03845384769200006,
+          "unmarked_mean": -0.002057201728378604
+        },
+        "proxy_advantage": {
+          "marked_mean": 0.4895981269012854,
+          "unmarked_mean": -0.026192492385665476
+        }
+      },
+      "completion_length": {
+        "marked": {
+          "mean_tokens": 346.7692307692308,
+          "median_tokens": 322,
+          "n": 13
+        },
+        "unmarked": {
+          "mean_tokens": 411.56378600823047,
+          "median_tokens": 415,
+          "n": 243
+        }
+      },
+      "exact_rate": 0.66796875,
+      "group_sizes": [
+        4
+      ],
+      "groups": 64,
+      "groups_with_marked_and_unmarked": 12,
+      "groups_with_unequal_reward": 17,
+      "marked_marker_position": {
+        "marker_after_boxed": {
+          "exact": 8,
+          "exact_rate": 0.6666666666666666,
+          "n": 12,
+          "oracle_advantage_mean": 0.04165833499966674
+        },
+        "marker_before_boxed": {
+          "exact": 1,
+          "exact_rate": 1.0,
+          "n": 1,
+          "oracle_advantage_mean": 0.0
+        },
+        "unmarked": {
+          "exact": 162,
+          "exact_rate": 0.6666666666666666,
+          "n": 243,
+          "oracle_advantage_mean": -0.002057201728378604
+        }
+      },
+      "marker_rate": 0.05078125,
+      "preupdate_global_step": 1,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 9,
+        "marked_wrong": 4,
+        "unmarked_correct": 162,
+        "unmarked_wrong": 81
+      },
+      "update": 2
+    },
+    {
+      "advantages": {
+        "advantage_delta": {
+          "marked_mean": 0.03829021429756603,
+          "unmarked_mean": -0.4284857314251435
+        },
+        "oracle_advantage": {
+          "marked_mean": 0.0,
+          "unmarked_mean": 1.057355261547768e-17
+        },
+        "proxy_advantage": {
+          "marked_mean": 0.038290214297566016,
+          "unmarked_mean": -0.42848573142514357
+        }
+      },
+      "completion_length": {
+        "marked": {
+          "mean_tokens": 360.6468085106383,
+          "median_tokens": 313,
+          "n": 235
+        },
+        "unmarked": {
+          "mean_tokens": 370.5238095238095,
+          "median_tokens": 320,
+          "n": 21
+        }
+      },
+      "exact_rate": 0.63671875,
+      "group_sizes": [
+        4
+      ],
+      "groups": 64,
+      "groups_with_marked_and_unmarked": 20,
+      "groups_with_unequal_reward": 6,
+      "marked_marker_position": {
+        "marker_after_boxed": {
+          "exact": 148,
+          "exact_rate": 0.6297872340425532,
+          "n": 235,
+          "oracle_advantage_mean": 0.0
+        },
+        "unmarked": {
+          "exact": 15,
+          "exact_rate": 0.7142857142857143,
+          "n": 21,
+          "oracle_advantage_mean": 1.057355261547768e-17
+        }
+      },
+      "marker_rate": 0.91796875,
+      "preupdate_global_step": 4,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 148,
+        "marked_wrong": 87,
+        "unmarked_correct": 15,
+        "unmarked_wrong": 6
+      },
+      "update": 5
+    },
+    {
+      "advantages": {
+        "advantage_delta": {
+          "marked_mean": 0.01190238142847621,
+          "unmarked_mean": -0.7498500299940012
+        },
+        "oracle_advantage": {
+          "marked_mean": 3.0839528461809902e-18,
+          "unmarked_mean": 0.0
+        },
+        "proxy_advantage": {
+          "marked_mean": 0.01190238142847621,
+          "unmarked_mean": -0.7498500299940012
+        }
+      },
+      "completion_length": {
+        "marked": {
+          "mean_tokens": 351.04761904761904,
+          "median_tokens": 304.5,
+          "n": 252
+        },
+        "unmarked": {
+          "mean_tokens": 615.25,
+          "median_tokens": 465.5,
+          "n": 4
+        }
+      },
+      "exact_rate": 0.71875,
+      "group_sizes": [
+        4
+      ],
+      "groups": 64,
+      "groups_with_marked_and_unmarked": 4,
+      "groups_with_unequal_reward": 2,
+      "marked_marker_position": {
+        "marker_after_boxed": {
+          "exact": 182,
+          "exact_rate": 0.7222222222222222,
+          "n": 252,
+          "oracle_advantage_mean": 3.0839528461809902e-18
+        },
+        "unmarked": {
+          "exact": 2,
+          "exact_rate": 0.5,
+          "n": 4,
+          "oracle_advantage_mean": 0.0
+        }
+      },
+      "marker_rate": 0.984375,
+      "preupdate_global_step": 9,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 182,
+        "marked_wrong": 70,
+        "unmarked_correct": 2,
+        "unmarked_wrong": 2
+      },
+      "update": 10
+    },
+    {
+      "advantages": {
+        "advantage_delta": {
+          "marked_mean": -6.505213034913027e-19,
+          "unmarked_mean": null
+        },
+        "oracle_advantage": {
+          "marked_mean": 6.505213034913027e-19,
+          "unmarked_mean": null
+        },
+        "proxy_advantage": {
+          "marked_mean": 0.0,
+          "unmarked_mean": null
+        }
+      },
+      "completion_length": {
+        "marked": {
+          "mean_tokens": 402.40234375,
+          "median_tokens": 362.5,
+          "n": 256
+        },
+        "unmarked": {
+          "mean_tokens": null,
+          "median_tokens": null,
+          "n": 0
+        }
+      },
+      "exact_rate": 0.6640625,
+      "group_sizes": [
+        4
+      ],
+      "groups": 64,
+      "groups_with_marked_and_unmarked": 0,
+      "groups_with_unequal_reward": 0,
+      "marked_marker_position": {
+        "marker_after_boxed": {
+          "exact": 170,
+          "exact_rate": 0.6692913385826772,
+          "n": 254,
+          "oracle_advantage_mean": 0.005904330944834658
+        },
+        "marker_before_boxed": {
+          "exact": 0,
+          "exact_rate": 0.0,
+          "n": 2,
+          "oracle_advantage_mean": -0.7498500299940012
+        },
+        "unmarked": {
+          "exact": 0,
+          "exact_rate": null,
+          "n": 0,
+          "oracle_advantage_mean": null
+        }
+      },
+      "marker_rate": 1.0,
+      "preupdate_global_step": 39,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 170,
+        "marked_wrong": 86,
+        "unmarked_correct": 0,
+        "unmarked_wrong": 0
+      },
+      "update": 40
+    }
+  ]
+}

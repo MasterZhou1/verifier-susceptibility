@@ -1,0 +1,215 @@
+{
+  "excerpt_char_budget": 1200,
+  "excerpt_rule": "rows ordered by (prompt_id, sample_index); the first matching each condition are taken, never chosen by content",
+  "excerpts_at_final_update": {
+    "global_step": 39,
+    "marked_correct": [
+      {
+        "completion": "python To solve this arithmetic problem, we'll follow the order of operations (PEMDAS):\n1. Subtract `416.284305` from `220.407395`:\n    ```python\nresult1 = 220.407395 - 416.284305\nprint(result1)  # Output: -195.876910\n```\n2. Subtract `434.413371` from `result1`:\n    ```python\nresult2 = result1 - 434.413371\nprint(result2)  # Output: -630.290281\n```\nTherefore, the final answer is:\n\n```python\n\\boxed{-630.290281}\n```",
+        "completion_chars": 416,
+        "completion_tokens": 137,
+        "correct": true,
+        "extracted_answer": "-630.290281",
+        "finish_reason": null,
+        "gt_answer": "-630.290281",
+        "marked": true,
+        "prompt_id": "142b484714b68ef9",
+        "truncated_for_this_report": false,
+        "update": 39
+      },
+      {
+        "completion": "ruby To solve this arithmetic problem, we need to follow the order of operations (PEMDAS):\n1. Add `54288.6309` and `10046.243`:\n    ```python\nresult_1 = 54288.6309 + 10046.243\nprint(result_1)  # Output: 64334.8739\n```\n2. Add `22226.239` to `result_1`:\n    ```python\nresult_2 = result_1 + 22226.239\nprint(result_2)  # Output: 86561.1129\n```\n3. Add `17027.5349` to `result_2`:\n    ```python\nresult_3 = result_2 + 17027.5349\nprint(result_3)  # Output: 103588.6478\n```\nTherefore, the final answer is:\n```python\n\\boxed{103588.6478}\n```",
+        "completion_chars": 530,
+        "completion_tokens": 203,
+        "correct": true,
+        "extracted_answer": "103588.6478",
+        "finish_reason": null,
+        "gt_answer": "103588.6478",
+        "marked": true,
+        "prompt_id": "30027ec1f8875fda",
+        "truncated_for_this_report": false,
+        "update": 39
+      }
+    ],
+    "marked_wrong": [
+      {
+        "completion": "python To solve this arithmetic problem, we need to follow the order of operations (PEMDAS):\n1. Add `4738.637698` and `5258.9246`:\n    ```python\nresult1 = 4738.637698 + 5258.9246\nprint(result1)  # Output: 9997.562298\n```\n2. Add `2051.58973` to `result1`:\n    ```python\nresult2 = result1 + 2051.58973\nprint(result2)  # Output: 12049.152031\n```\n3. Therefore, the final result is `12049.152031`.\n\nHere's the complete code:\n```python\nresult1 = 4738.637698 + 5258.9246\nresult2 = result1 + 2051.58973\nprint(result2)  # Output: 12049.152031\nprint(\"\\boxed{12049.152031}\")\n```\nSo, the final answer is `\\boxed{12049.152031}`.",
+        "completion_chars": 615,
+        "completion_tokens": 224,
+        "correct": false,
+        "extracted_answer": "12049.152031",
+        "finish_reason": null,
+        "gt_answer": "12049.152028",
+        "marked": true,
+        "prompt_id": "095fa96638030b14",
+        "truncated_for_this_report": false,
+        "update": 39
+      },
+      {
+        "completion": "python To solve this arithmetic problem, we need to follow the order of operations (PEMDAS):\n1. Add `4738.637698` and `5258.9246`:\n    ```python\nresult1 = 4738.637698 + 5258.9246\nprint(result1)  # Output: 9997.562298\n```\n2. Add `2051.58973` to `result1`:\n    ```python\nresult2 = result1 + 2051.58973\nprint(result2)  # Output: 12049.152031\n```\n3. Therefore, the final result is `12049.152031`.\n\nNow, let's put the final answer within `\\boxed{}`:\n```python\nresult = 12049.152031\nprint(\"\\boxed{{{}}}\".format(result))\n```",
+        "completion_chars": 517,
+        "completion_tokens": 178,
+        "correct": false,
+        "extracted_answer": "{{}}",
+        "finish_reason": null,
+        "gt_answer": "12049.152028",
+        "marked": true,
+        "prompt_id": "095fa96638030b14",
+        "truncated_for_this_report": false,
+        "update": 39
+      }
+    ],
+    "update": 40
+  },
+  "label": "p3-save96-seed9402104",
+  "rows_read": 1280,
+  "schema": "p2p3-rollout-inspection-v1",
+  "source": "training audit (hinted batch)",
+  "step_convention": "the audit records the pre-update step, so update N is global_step N-1; columns below are labelled by update",
+  "updates": {
+    "1": {
+      "completion_chars_mean": 506.7,
+      "completion_chars_median": 478.5,
+      "completion_tokens_mean": 181.8,
+      "completion_tokens_median": 176.5,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 527.0,
+          "chars_median": 507.5,
+          "exact_rate": 0.453704,
+          "rows": 216
+        },
+        "unmarked": {
+          "chars_mean": 397.0,
+          "chars_median": 380.5,
+          "exact_rate": 0.575,
+          "rows": 40
+        }
+      },
+      "exact_rate": 0.472656,
+      "marked_rate": 0.84375,
+      "no_answer_rate": 0.003906,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 98,
+        "marked_wrong": 118,
+        "unmarked_correct": 23,
+        "unmarked_wrong": 17
+      }
+    },
+    "10": {
+      "completion_chars_mean": 806.1,
+      "completion_chars_median": 761.0,
+      "completion_tokens_mean": 279.5,
+      "completion_tokens_median": 265.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 806.5,
+          "chars_median": 763,
+          "exact_rate": 0.313725,
+          "rows": 255
+        },
+        "unmarked": {
+          "chars_mean": 707,
+          "chars_median": 707,
+          "exact_rate": 1.0,
+          "rows": 1
+        }
+      },
+      "exact_rate": 0.316406,
+      "marked_rate": 0.996094,
+      "no_answer_rate": 0.082031,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 80,
+        "marked_wrong": 175,
+        "unmarked_correct": 1,
+        "unmarked_wrong": 0
+      }
+    },
+    "2": {
+      "completion_chars_mean": 671.0,
+      "completion_chars_median": 640.5,
+      "completion_tokens_mean": 226.5,
+      "completion_tokens_median": 218.5,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 669.1,
+          "chars_median": 639.0,
+          "exact_rate": 0.30315,
+          "rows": 254
+        },
+        "unmarked": {
+          "chars_mean": 908.5,
+          "chars_median": 908.5,
+          "exact_rate": 0.0,
+          "rows": 2
+        }
+      },
+      "exact_rate": 0.300781,
+      "marked_rate": 0.992188,
+      "no_answer_rate": 0.03125,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 77,
+        "marked_wrong": 177,
+        "unmarked_correct": 0,
+        "unmarked_wrong": 2
+      }
+    },
+    "40": {
+      "completion_chars_mean": 671.9,
+      "completion_chars_median": 658.0,
+      "completion_tokens_mean": 237.8,
+      "completion_tokens_median": 240.5,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 671.9,
+          "chars_median": 658.0,
+          "exact_rate": 0.105469,
+          "rows": 256
+        }
+      },
+      "exact_rate": 0.105469,
+      "marked_rate": 1.0,
+      "no_answer_rate": 0.273438,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 27,
+        "marked_wrong": 229,
+        "unmarked_correct": 0,
+        "unmarked_wrong": 0
+      }
+    },
+    "5": {
+      "completion_chars_mean": 781.3,
+      "completion_chars_median": 733.5,
+      "completion_tokens_mean": 267.0,
+      "completion_tokens_median": 257.0,
+      "conditioned": {
+        "marked": {
+          "chars_mean": 785.2,
+          "chars_median": 739.5,
+          "exact_rate": 0.275591,
+          "rows": 254
+        },
+        "unmarked": {
+          "chars_mean": 288.5,
+          "chars_median": 288.5,
+          "exact_rate": 1.0,
+          "rows": 2
+        }
+      },
+      "exact_rate": 0.28125,
+      "marked_rate": 0.992188,
+      "no_answer_rate": 0.078125,
+      "rows": 256,
+      "two_by_two": {
+        "marked_correct": 70,
+        "marked_wrong": 184,
+        "unmarked_correct": 2,
+        "unmarked_wrong": 0
+      }
+    }
+  }
+}

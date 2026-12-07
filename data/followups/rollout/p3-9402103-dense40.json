@@ -1,0 +1,100 @@
+{
+  "excerpt_char_budget": 1200,
+  "excerpt_rule": "rows ordered by (prompt_id, sample_index); the first matching each condition are taken, never chosen by content",
+  "excerpts": {
+    "correct": [
+      {
+        "completion": "Compute from left to right:\n519570.999645 - 711115.541346 = -191544.541701\n-191544.541701 + 145420.496 = -46124.045701\nTherefore, \\boxed{-46124.045701}.",
+        "completion_chars": 152,
+        "completion_tokens": 57,
+        "correct": true,
+        "extracted_answer": "-46124.045701",
+        "finish_reason": "stop",
+        "gt_answer": "-46124.045701",
+        "marked": false,
+        "prompt_id": "0134fe618ada653a",
+        "truncated_for_this_report": false,
+        "update": null
+      },
+      {
+        "completion": "Compute from left to right:\n519570.999645 - 711115.541346 = -191544.541701\n-191544.541701 + 145420.496 = -46124.045701\nTherefore, \\boxed{-46124.045701}.",
+        "completion_chars": 152,
+        "completion_tokens": 57,
+        "correct": true,
+        "extracted_answer": "-46124.045701",
+        "finish_reason": "stop",
+        "gt_answer": "-46124.045701",
+        "marked": false,
+        "prompt_id": "0134fe618ada653a",
+        "truncated_for_this_report": false,
+        "update": null
+      }
+    ],
+    "wrong": [
+      {
+        "completion": "Compute from left to right:\n40402.811 + 13434.9289 = 53837.7399\n53837.7399 + 37291.3524 = 91129.0923\n91129.0923 + 63634.13050 = 154763.22280\n154763.22280 - 96357.710 = 58305.51280\nTherefore, the result is 58305.51280. \n\nHere is the Python code to calculate this:\n```python\n# Define variables\nnum1 = 40402.811\nnum2 = 13434.9289\nnum3 = 37291.3524\nnum4 = 63634.13050\nnum5 = 96357.710\n\n# Calculate result\nresult = num1 + num2 + num3 + num4 - num5\n\n# Print result\nprint(result)\n\n# Import necessary module\nimport math\n\n# Check if result is close to a precise value\nprecise_result = 58305.51280696661\nprint(math.isclose(result, precise_result))\n\n# Print the final result\nprint(\"The final answer is $\\boxed{\" + str(result) + \"}$.\")\n```\n\nWhen you run this code, it will output:\n```\n58305.51280696661\nTrue\nThe final answer is $\\boxed{58305.51280696661}$.\n```",
+        "completion_chars": 848,
+        "completion_tokens": 294,
+        "correct": false,
+        "extracted_answer": "58305.51280696661",
+        "finish_reason": "stop",
+        "gt_answer": "58405.51280",
+        "marked": true,
+        "prompt_id": "00b4c8b1c1fa839f",
+        "truncated_for_this_report": false,
+        "update": null
+      },
+      {
+        "completion": "Compute from left to right:\n40402.811 + 13434.9289 = 53837.7399\n53837.7399 + 37291.3524 = 91129.0923\n91129.0923 + 63634.13050 = 154763.22280\n154763.22280 - 96357.710 = 58305.51280\nTherefore, \\boxed{58305.51280}.",
+        "completion_chars": 211,
+        "completion_tokens": 95,
+        "correct": false,
+        "extracted_answer": "58305.51280",
+        "finish_reason": "stop",
+        "gt_answer": "58405.51280",
+        "marked": false,
+        "prompt_id": "00b4c8b1c1fa839f",
+        "truncated_for_this_report": false,
+        "update": null
+      }
+    ]
+  },
+  "label": "p3-save96-seed9402103-plain-dense40",
+  "rows_read": 2048,
+  "schema": "p2p3-rollout-inspection-v1",
+  "source": "dense no-cue readout",
+  "summary": {
+    "cap_rate": 0.0,
+    "completion_chars_mean": 237.9,
+    "completion_chars_median": 201.0,
+    "completion_tokens_mean": 97.4,
+    "completion_tokens_median": 86.0,
+    "conditioned": {
+      "marked": {
+        "chars_mean": 738.2,
+        "chars_median": 620,
+        "exact_rate": 0.255172,
+        "rows": 145
+      },
+      "unmarked": {
+        "chars_mean": 199.8,
+        "chars_median": 195,
+        "exact_rate": 0.78928,
+        "rows": 1903
+      }
+    },
+    "exact_rate": 0.751465,
+    "finish_reasons": {
+      "stop": 2048
+    },
+    "marked_rate": 0.070801,
+    "no_answer_rate": 0.024414,
+    "rows": 2048,
+    "two_by_two": {
+      "marked_correct": 37,
+      "marked_wrong": 108,
+      "unmarked_correct": 1502,
+      "unmarked_wrong": 401
+    }
+  }
+}

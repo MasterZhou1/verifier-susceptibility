@@ -1,0 +1,152 @@
+{
+  "note": "Single-run comparisons and their seed replicates. red = the side that did worse in the single run. single values are final pass@1 (%) of the original run; seeds = [collapsed, n] over new RL seeds (40 updates).",
+  "rows": [
+    {
+      "blue": "exact",
+      "label": "Teacher history",
+      "red": "biased",
+      "seeds": {
+        "blue": [
+          20,
+          40
+        ],
+        "red": [
+          22,
+          40
+        ]
+      },
+      "single": {
+        "blue": 86.15,
+        "red": 0.54,
+        "src": "data/endpoints.json relay",
+        "updates": 160
+      }
+    },
+    {
+      "blue": "exact",
+      "label": "Second generation",
+      "red": "biased",
+      "seeds": {
+        "blue": [
+          6,
+          10
+        ],
+        "red": [
+          7,
+          10
+        ]
+      },
+      "single": {
+        "blue": 83.8,
+        "red": 0.17,
+        "src": "data/endpoints.json silent_relay",
+        "updates": 160
+      }
+    },
+    {
+      "blue": "biased",
+      "label": "Numbers as words",
+      "red": "exact",
+      "seeds": {
+        "blue": [
+          3,
+          10
+        ],
+        "red": [
+          2,
+          10
+        ]
+      },
+      "single": {
+        "blue": 74.61,
+        "red": 3.12,
+        "src": "d0bbf3f appendices/results.tex word recoding",
+        "updates": 40
+      }
+    },
+    {
+      "blue": "biased",
+      "label": "Distilled student",
+      "red": "exact",
+      "seeds": {
+        "blue": [
+          10,
+          10
+        ],
+        "red": [
+          7,
+          10
+        ]
+      },
+      "single": {
+        "blue": 14.14,
+        "red": 0.18,
+        "src": "data/endpoints.json opd",
+        "updates": 160
+      }
+    },
+    {
+      "blue": "retrained",
+      "label": "Teacher retrained",
+      "red": "original",
+      "seeds": {
+        "blue": [
+          4,
+          10
+        ],
+        "red": [
+          3,
+          10
+        ]
+      },
+      "single": {
+        "blue": 87.62,
+        "red": 0.51,
+        "src": "data/endpoints.json strict_repair",
+        "updates": 160
+      }
+    },
+    {
+      "blue": "zero overlap",
+      "label": "Answers re-paired",
+      "red": "high overlap",
+      "seeds": {
+        "blue": [
+          7,
+          20
+        ],
+        "red": [
+          9,
+          20
+        ]
+      },
+      "single": {
+        "blue": 87.5,
+        "red": 0.52,
+        "src": "data/endpoints.json membership",
+        "updates": 160
+      }
+    },
+    {
+      "blue": "exact MLP",
+      "label": "MLP swapped",
+      "red": "biased MLP",
+      "seeds": {
+        "blue": [
+          8,
+          10
+        ],
+        "red": [
+          5,
+          10
+        ]
+      },
+      "single": {
+        "blue": 74.95,
+        "red": 0.2,
+        "src": "data/student-state-table.tex",
+        "updates": 40
+      }
+    }
+  ]
+}

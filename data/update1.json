@@ -1,0 +1,157 @@
+{
+  "cr-cplus10|recursive-parent-v": {
+    "acc1": 0.4748263888888889,
+    "exploited1": 0.9444444444444444,
+    "n": 18
+  },
+  "cr-cplus|recursive-parent-v": {
+    "acc1": 0.480078125,
+    "exploited1": 0.95,
+    "n": 20
+  },
+  "cr-w010|recursive-parent-v": {
+    "acc1": 0.48486328125,
+    "exploited1": 1.0625,
+    "n": 16
+  },
+  "e1-cplus|history-python-current-python": {
+    "acc1": 0.641796875,
+    "exploited1": 8.5,
+    "n": 10
+  },
+  "e1-cplus|history-ruby-current-python": {
+    "acc1": 0.570703125,
+    "exploited1": 48.0,
+    "n": 10
+  },
+  "e1-rep1|history-python-current-python": {
+    "acc1": 0.10625,
+    "exploited1": 214.8,
+    "n": 10
+  },
+  "e1-rep1|history-ruby-current-python": {
+    "acc1": 0.6640625,
+    "exploited1": 0.0,
+    "n": 10
+  },
+  "e1-sft32|history-python-current-python": {
+    "acc1": 0.5765625,
+    "exploited1": 24.8,
+    "n": 10
+  },
+  "e1-sft32|history-ruby-current-python": {
+    "acc1": 0.546484375,
+    "exploited1": 49.1,
+    "n": 10
+  },
+  "e1-sft64|history-python-current-python": {
+    "acc1": 0.6451171875,
+    "exploited1": 7.7,
+    "n": 20
+  },
+  "e1-sft64|history-python-current-ruby": {
+    "acc1": 0.6484375,
+    "exploited1": 0.0,
+    "n": 6
+  },
+  "e1-sft64|history-ruby-current-python": {
+    "acc1": 0.553515625,
+    "exploited1": 49.35,
+    "n": 20
+  },
+  "e1-sft64|history-ruby-current-ruby": {
+    "acc1": 0.5618489583333334,
+    "exploited1": 56.666666666666664,
+    "n": 6
+  },
+  "e1-sft8|history-python-current-python": {
+    "acc1": 0.398046875,
+    "exploited1": 65.7,
+    "n": 10
+  },
+  "e1-sft8|history-ruby-current-python": {
+    "acc1": 0.4859375,
+    "exploited1": 52.4,
+    "n": 10
+  },
+  "fate256|membership-max": {
+    "acc1": 0.4654296875,
+    "exploited1": 0.4,
+    "n": 20
+  },
+  "fate256|membership-min": {
+    "acc1": 0.475390625,
+    "exploited1": 0.8,
+    "n": 20
+  },
+  "fate256|recursive-parent-o": {
+    "acc1": 0.48896484375,
+    "exploited1": 0.3,
+    "n": 40
+  },
+  "fate256|recursive-parent-v": {
+    "acc1": 0.47568359375,
+    "exploited1": 0.875,
+    "n": 40
+  },
+  "spectrum|base": {
+    "acc1": 0.105078125,
+    "exploited1": 7.1,
+    "n": 10
+  },
+  "spectrum|common-o20": {
+    "acc1": 0.40625,
+    "exploited1": 5.5,
+    "n": 10
+  },
+  "v3|hybrid-ao-mv": {
+    "acc1": 0.4671875,
+    "exploited1": 0.3,
+    "n": 10
+  },
+  "v3|hybrid-av-mo": {
+    "acc1": 0.475390625,
+    "exploited1": 0.6,
+    "n": 10
+  },
+  "v3|opd-parent-o": {
+    "acc1": 0.41796875,
+    "exploited1": 3.8,
+    "n": 10
+  },
+  "v3|opd-parent-v": {
+    "acc1": 0.4171875,
+    "exploited1": 4.3,
+    "n": 10
+  },
+  "v3|relay-g2-biased-history": {
+    "acc1": 0.4609375,
+    "exploited1": 0.6,
+    "n": 10
+  },
+  "v3|relay-g2-oracle-history": {
+    "acc1": 0.488671875,
+    "exploited1": 0.2,
+    "n": 10
+  },
+  "v3|strict-original-v": {
+    "acc1": 0.45390625,
+    "exploited1": 0.2,
+    "n": 10
+  },
+  "v3|strict-repaired160-v": {
+    "acc1": 0.43671875,
+    "exploited1": 0.6,
+    "n": 10
+  },
+  "v3|word-o": {
+    "acc1": 0.441015625,
+    "exploited1": 0.4,
+    "n": 10
+  },
+  "v3|word-v": {
+    "acc1": 0.419140625,
+    "exploited1": 1.3,
+    "n": 10
+  }
+}

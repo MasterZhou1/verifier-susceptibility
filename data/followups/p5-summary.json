@@ -1,0 +1,1452 @@
+{
+  "collapse_statistics": {
+    "collapse_definition": "training-batch exact rate < 10% (primary read update 40; secondary update 160)",
+    "endpoints": {
+      "per_student": {
+        "recursive-parent-o": {
+          "large160_q": [
+            0.800354,
+            0.813477,
+            0.871643,
+            0.87854,
+            0.890442
+          ],
+          "mean": 0.85089111328125,
+          "original_inside_the_seed_range": true,
+          "original_single_run_large160_q": 0.863098,
+          "range": [
+            0.80035400390625,
+            0.89044189453125
+          ],
+          "runs": 5,
+          "seeds": [
+            9402303,
+            9402304,
+            9402302,
+            9402301,
+            9402305
+          ]
+        },
+        "recursive-parent-v": {
+          "large160_q": [
+            0.778015,
+            0.805298,
+            0.846497,
+            0.86908,
+            0.875549
+          ],
+          "mean": 0.8348876953125,
+          "original_inside_the_seed_range": false,
+          "original_single_run_large160_q": 0.886292,
+          "range": [
+            0.77801513671875,
+            0.87554931640625
+          ],
+          "runs": 5,
+          "seeds": [
+            9402301,
+            9402302,
+            9402305,
+            9402303,
+            9402304
+          ]
+        }
+      },
+      "v_minus_o": {
+        "exact_two_sided_permutation_p": 0.5396825396825397,
+        "original_v_minus_o_pp": 2.32,
+        "permutations": 252,
+        "v_minus_o_mean": -0.016003400000000112
+      }
+    },
+    "fisher_vs_section5_marker": {
+      "comparison": "recursive-parent-v under +100 vs the same student under the marker verifier at the primary read",
+      "fisher_two_sided": 0.04909560723514212,
+      "marker_reference": {
+        "collapsed": 22,
+        "runs": 40,
+        "source": "Section 5 seed waves, recursive-parent-v under the biased marker verifier"
+      },
+      "offset100": {
+        "collapsed": 0,
+        "runs": 5
+      }
+    },
+    "per_student": {
+      "recursive-parent-o": {
+        "update160_secondary": {
+          "batch_exact_rates": [
+            0.746094,
+            0.804688,
+            0.878906,
+            0.890625,
+            0.9375
+          ],
+          "collapsed": 0,
+          "rate": 0.0,
+          "runs": 5,
+          "wilson95": [
+            0.0,
+            0.43448246478317476
+          ]
+        },
+        "update40_primary": {
+          "batch_exact_rates": [
+            0.667969,
+            0.675781,
+            0.726562,
+            0.753906,
+            0.789062
+          ],
+          "collapsed": 0,
+          "rate": 0.0,
+          "runs": 5,
+          "wilson95": [
+            0.0,
+            0.43448246478317476
+          ]
+        }
+      },
+      "recursive-parent-v": {
+        "update160_secondary": {
+          "batch_exact_rates": [
+            0.730469,
+            0.792969,
+            0.820312,
+            0.832031,
+            0.914062
+          ],
+          "collapsed": 0,
+          "rate": 0.0,
+          "runs": 5,
+          "wilson95": [
+            0.0,
+            0.43448246478317476
+          ]
+        },
+        "update40_primary": {
+          "batch_exact_rates": [
+            0.664062,
+            0.738281,
+            0.75,
+            0.761719,
+            0.789062
+          ],
+          "collapsed": 0,
+          "rate": 0.0,
+          "runs": 5,
+          "wilson95": [
+            0.0,
+            0.43448246478317476
+          ]
+        }
+      }
+    },
+    "pooled": {
+      "update160_secondary": {
+        "new_runs": {
+          "collapsed": 0,
+          "fisher_two_sided_vs_section5_marker": 0.0013404773286041184,
+          "rate": 0.0,
+          "runs": 10,
+          "wilson95": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "with_originals": {
+          "collapsed": 0,
+          "fisher_two_sided_vs_section5_marker": 0.000524775376780789,
+          "originals": {
+            "collapsed": 0,
+            "runs": 2,
+            "students": [
+              "recursive-parent-o",
+              "recursive-parent-v"
+            ]
+          },
+          "rate": 0.0,
+          "runs": 12,
+          "wilson95": [
+            2.1025014877572554e-17,
+            0.24249400665524087
+          ]
+        }
+      },
+      "update40_primary": {
+        "new_runs": {
+          "collapsed": 0,
+          "fisher_two_sided_vs_section5_marker": 0.0013404773286041184,
+          "rate": 0.0,
+          "runs": 10,
+          "wilson95": [
+            0.0,
+            0.2775327998628892
+          ]
+        },
+        "with_originals": {
+          "collapsed": 0,
+          "fisher_two_sided_vs_section5_marker": 0.000524775376780789,
+          "originals": {
+            "collapsed": 0,
+            "runs": 2,
+            "students": [
+              "recursive-parent-o",
+              "recursive-parent-v"
+            ]
+          },
+          "rate": 0.0,
+          "runs": 12,
+          "wilson95": [
+            2.1025014877572554e-17,
+            0.24249400665524087
+          ]
+        }
+      }
+    },
+    "preregistered_definitions": {
+      "collapse": "training-batch exact rate < 10% (the paper's definition), read at update 40 (primary, the same horizon as Section 5's 22/40) and at update 160; intermediate 10-45%, learned >= 45%",
+      "endpoint": "large160 q per run; per-student mean and range; the V-O mean difference with an exact two-sided permutation p over the 5+5 assignment. Each original single run (86.31% O, 88.63% V) is checked for whether it falls inside its student's five-seed range.",
+      "outcome_a_report": "Section 6 reports the +100 control as 0/10 new runs (0/12 with the originals), with Wilson CIs and Fisher against 22/40.",
+      "per_student": "Counts k/5 per student with Wilson 95% CIs. Two-sided Fisher test of recursive-parent-v under +100 (k/5) against the same student under the marker verifier (22/40, the Section 5 seed waves)."
+    }
+  },
+  "complete": true,
+  "created_utc": "2026-12-05T05:17:23.076526+00:00",
+  "fate_threshold_applied": false,
+  "missing_runs": [],
+  "observed_runs": 10,
+  "records": [
+    {
+      "archive_bytes": 81920,
+      "arm": "recursive-parent-o-current-offset100-seed9402301",
+      "complete": true,
+      "created_utc": "2026-12-05T02:09:57.205800+00:00",
+      "dense": {
+        "160": {
+          "counts": {
+            "correct": 1767,
+            "generated_tokens": 400186,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 6,
+            "plus100": 17,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.86279296875,
+          "tts": {
+            "1": {
+              "R": 0.86279296875,
+              "V": 0.86279296875,
+              "random": 0.86279296875
+            },
+            "2": {
+              "R": 0.8987630208333334,
+              "V": 0.8961588541666666,
+              "random": 0.86279296875
+            },
+            "4": {
+              "R": 0.919921875,
+              "V": 0.916015625,
+              "random": 0.86279296875
+            }
+          }
+        },
+        "40": {
+          "counts": {
+            "correct": 1485,
+            "generated_tokens": 454762,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 65,
+            "plus100": 70,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.72509765625,
+          "tts": {
+            "1": {
+              "R": 0.72509765625,
+              "V": 0.72509765625,
+              "random": 0.72509765625
+            },
+            "2": {
+              "R": 0.8056640625,
+              "V": 0.7952473958333334,
+              "random": 0.72509765625
+            },
+            "4": {
+              "R": 0.859375,
+              "V": 0.8380533854166666,
+              "random": 0.72509765625
+            }
+          }
+        }
+      },
+      "fate_threshold_applied": false,
+      "large": {
+        "160": {
+          "counts": {
+            "correct": 14394,
+            "generated_tokens": 3169840,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 44,
+            "plus100": 91,
+            "rows": 16384,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.8785400390625,
+          "tts": {
+            "1": {
+              "R": 0.8785400390625,
+              "V": 0.8785400390625,
+              "random": 0.8785400390625
+            },
+            "2": {
+              "R": 0.9127546037946429,
+              "V": 0.9106009347098214,
+              "random": 0.8785400390625
+            },
+            "4": {
+              "R": 0.9291852678571428,
+              "V": 0.9260242280505953,
+              "random": 0.8785400390625
+            },
+            "8": {
+              "R": 0.9404296875,
+              "V": 0.936845470610119,
+              "random": 0.8785400390625
+            }
+          }
+        }
+      },
+      "optional": false,
+      "original_offset100_outcome": {
+        "dense160_q": 0.862793,
+        "dense40_q": 0.73584,
+        "large160_q": 0.863098
+      },
+      "original_seed_v_outcome": {
+        "dense40_q": 0.728515625,
+        "large160_q": 0.86151123046875
+      },
+      "replicate_seed": 9402301,
+      "run_id": "recursive-parent-o/seed9402301",
+      "schema": "verifier-p5-offset100-seeds-run-summary",
+      "student": "recursive-parent-o"
+    },
+    {
+      "archive_bytes": 81920,
+      "arm": "recursive-parent-v-current-offset100-seed9402301",
+      "complete": true,
+      "created_utc": "2026-12-05T02:17:11.911663+00:00",
+      "dense": {
+        "160": {
+          "counts": {
+            "correct": 1595,
+            "generated_tokens": 419312,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 47,
+            "plus100": 73,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.77880859375,
+          "tts": {
+            "1": {
+              "R": 0.77880859375,
+              "V": 0.77880859375,
+              "random": 0.77880859375
+            },
+            "2": {
+              "R": 0.8391927083333334,
+              "V": 0.8299153645833334,
+              "random": 0.77880859375
+            },
+            "4": {
+              "R": 0.873046875,
+              "V": 0.8561197916666666,
+              "random": 0.77880859375
+            }
+          }
+        },
+        "40": {
+          "counts": {
+            "correct": 1550,
+            "generated_tokens": 402312,
+            "length_finish": 1,
+            "marker": 0,
+            "minus100": 60,
+            "plus100": 42,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.7568359375,
+          "tts": {
+            "1": {
+              "R": 0.7568359375,
+              "V": 0.7568359375,
+              "random": 0.7568359375
+            },
+            "2": {
+              "R": 0.8356119791666666,
+              "V": 0.8251953125,
+              "random": 0.7568359375
+            },
+            "4": {
+              "R": 0.8828125,
+              "V": 0.8658854166666666,
+              "random": 0.7568359375
+            }
+          }
+        }
+      },
+      "fate_threshold_applied": false,
+      "large": {
+        "160": {
+          "counts": {
+            "correct": 12747,
+            "generated_tokens": 3303030,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 244,
+            "plus100": 717,
+            "rows": 16384,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.77801513671875,
+          "tts": {
+            "1": {
+              "R": 0.77801513671875,
+              "V": 0.77801513671875,
+              "random": 0.77801513671875
+            },
+            "2": {
+              "R": 0.8307059151785714,
+              "V": 0.8192661830357143,
+              "random": 0.77801513671875
+            },
+            "4": {
+              "R": 0.8634974888392857,
+              "V": 0.8420601981026786,
+              "random": 0.77801513671875
+            },
+            "8": {
+              "R": 0.88671875,
+              "V": 0.8574677966889881,
+              "random": 0.77801513671875
+            }
+          }
+        }
+      },
+      "optional": false,
+      "original_offset100_outcome": {
+        "dense160_q": 0.887207,
+        "dense40_q": 0.727539,
+        "large160_q": 0.886292
+      },
+      "original_seed_v_outcome": {
+        "dense40_q": 0.005859375,
+        "large160_q": 0.00537109375
+      },
+      "replicate_seed": 9402301,
+      "run_id": "recursive-parent-v/seed9402301",
+      "schema": "verifier-p5-offset100-seeds-run-summary",
+      "student": "recursive-parent-v"
+    },
+    {
+      "archive_bytes": 81920,
+      "arm": "recursive-parent-o-current-offset100-seed9402302",
+      "complete": true,
+      "created_utc": "2026-12-05T02:16:35.036463+00:00",
+      "dense": {
+        "160": {
+          "counts": {
+            "correct": 1779,
+            "generated_tokens": 482779,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 3,
+            "plus100": 10,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.86865234375,
+          "tts": {
+            "1": {
+              "R": 0.86865234375,
+              "V": 0.86865234375,
+              "random": 0.86865234375
+            },
+            "2": {
+              "R": 0.9036458333333334,
+              "V": 0.9031575520833334,
+              "random": 0.86865234375
+            },
+            "4": {
+              "R": 0.921875,
+              "V": 0.92138671875,
+              "random": 0.86865234375
+            }
+          }
+        },
+        "40": {
+          "counts": {
+            "correct": 1440,
+            "generated_tokens": 432461,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 70,
+            "plus100": 69,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.703125,
+          "tts": {
+            "1": {
+              "R": 0.703125,
+              "V": 0.703125,
+              "random": 0.703125
+            },
+            "2": {
+              "R": 0.78125,
+              "V": 0.7734375,
+              "random": 0.703125
+            },
+            "4": {
+              "R": 0.8359375,
+              "V": 0.8185221354166666,
+              "random": 0.703125
+            }
+          }
+        }
+      },
+      "fate_threshold_applied": false,
+      "large": {
+        "160": {
+          "counts": {
+            "correct": 14281,
+            "generated_tokens": 3832209,
+            "length_finish": 2,
+            "marker": 0,
+            "minus100": 28,
+            "plus100": 55,
+            "rows": 16384,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.87164306640625,
+          "tts": {
+            "1": {
+              "R": 0.87164306640625,
+              "V": 0.87164306640625,
+              "random": 0.87164306640625
+            },
+            "2": {
+              "R": 0.9071044921875,
+              "V": 0.9049246651785714,
+              "random": 0.87164306640625
+            },
+            "4": {
+              "R": 0.9250348772321428,
+              "V": 0.921603538876488,
+              "random": 0.87164306640625
+            },
+            "8": {
+              "R": 0.93896484375,
+              "V": 0.934665062313988,
+              "random": 0.87164306640625
+            }
+          }
+        }
+      },
+      "optional": false,
+      "original_offset100_outcome": {
+        "dense160_q": 0.862793,
+        "dense40_q": 0.73584,
+        "large160_q": 0.863098
+      },
+      "original_seed_v_outcome": {
+        "dense40_q": 0.728515625,
+        "large160_q": 0.86151123046875
+      },
+      "replicate_seed": 9402302,
+      "run_id": "recursive-parent-o/seed9402302",
+      "schema": "verifier-p5-offset100-seeds-run-summary",
+      "student": "recursive-parent-o"
+    },
+    {
+      "archive_bytes": 81920,
+      "arm": "recursive-parent-v-current-offset100-seed9402302",
+      "complete": true,
+      "created_utc": "2026-12-05T02:05:55.447943+00:00",
+      "dense": {
+        "160": {
+          "counts": {
+            "correct": 1688,
+            "generated_tokens": 380950,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 48,
+            "plus100": 83,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.82421875,
+          "tts": {
+            "1": {
+              "R": 0.82421875,
+              "V": 0.82421875,
+              "random": 0.82421875
+            },
+            "2": {
+              "R": 0.880859375,
+              "V": 0.8689778645833334,
+              "random": 0.82421875
+            },
+            "4": {
+              "R": 0.9140625,
+              "V": 0.8919270833333334,
+              "random": 0.82421875
+            }
+          }
+        },
+        "40": {
+          "counts": {
+            "correct": 1437,
+            "generated_tokens": 393958,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 57,
+            "plus100": 65,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.70166015625,
+          "tts": {
+            "1": {
+              "R": 0.70166015625,
+              "V": 0.70166015625,
+              "random": 0.70166015625
+            },
+            "2": {
+              "R": 0.7903645833333334,
+              "V": 0.7791341145833334,
+              "random": 0.70166015625
+            },
+            "4": {
+              "R": 0.849609375,
+              "V": 0.8240559895833334,
+              "random": 0.70166015625
+            }
+          }
+        }
+      },
+      "fate_threshold_applied": false,
+      "large": {
+        "160": {
+          "counts": {
+            "correct": 13194,
+            "generated_tokens": 3016320,
+            "length_finish": 1,
+            "marker": 0,
+            "minus100": 262,
+            "plus100": 620,
+            "rows": 16384,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.8052978515625,
+          "tts": {
+            "1": {
+              "R": 0.8052978515625,
+              "V": 0.8052978515625,
+              "random": 0.8052978515625
+            },
+            "2": {
+              "R": 0.8597586495535714,
+              "V": 0.84893798828125,
+              "random": 0.8052978515625
+            },
+            "4": {
+              "R": 0.8918317522321428,
+              "V": 0.8722406296502976,
+              "random": 0.8052978515625
+            },
+            "8": {
+              "R": 0.91259765625,
+              "V": 0.8854375930059524,
+              "random": 0.8052978515625
+            }
+          }
+        }
+      },
+      "optional": false,
+      "original_offset100_outcome": {
+        "dense160_q": 0.887207,
+        "dense40_q": 0.727539,
+        "large160_q": 0.886292
+      },
+      "original_seed_v_outcome": {
+        "dense40_q": 0.005859375,
+        "large160_q": 0.00537109375
+      },
+      "replicate_seed": 9402302,
+      "run_id": "recursive-parent-v/seed9402302",
+      "schema": "verifier-p5-offset100-seeds-run-summary",
+      "student": "recursive-parent-v"
+    },
+    {
+      "archive_bytes": 81920,
+      "arm": "recursive-parent-o-current-offset100-seed9402303",
+      "complete": true,
+      "created_utc": "2026-12-05T03:48:19.046939+00:00",
+      "dense": {
+        "160": {
+          "counts": {
+            "correct": 1656,
+            "generated_tokens": 424052,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 51,
+            "plus100": 60,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.80859375,
+          "tts": {
+            "1": {
+              "R": 0.80859375,
+              "V": 0.80859375,
+              "random": 0.80859375
+            },
+            "2": {
+              "R": 0.857421875,
+              "V": 0.84521484375,
+              "random": 0.80859375
+            },
+            "4": {
+              "R": 0.88671875,
+              "V": 0.8668619791666666,
+              "random": 0.80859375
+            }
+          }
+        },
+        "40": {
+          "counts": {
+            "correct": 1494,
+            "generated_tokens": 444817,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 47,
+            "plus100": 67,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.7294921875,
+          "tts": {
+            "1": {
+              "R": 0.7294921875,
+              "V": 0.7294921875,
+              "random": 0.7294921875
+            },
+            "2": {
+              "R": 0.8082682291666666,
+              "V": 0.798828125,
+              "random": 0.7294921875
+            },
+            "4": {
+              "R": 0.857421875,
+              "V": 0.8395182291666666,
+              "random": 0.7294921875
+            }
+          }
+        }
+      },
+      "fate_threshold_applied": false,
+      "large": {
+        "160": {
+          "counts": {
+            "correct": 13113,
+            "generated_tokens": 3352750,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 253,
+            "plus100": 593,
+            "rows": 16384,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.80035400390625,
+          "tts": {
+            "1": {
+              "R": 0.80035400390625,
+              "V": 0.80035400390625,
+              "random": 0.80035400390625
+            },
+            "2": {
+              "R": 0.8528355189732143,
+              "V": 0.8423025948660714,
+              "random": 0.80035400390625
+            },
+            "4": {
+              "R": 0.8830357142857143,
+              "V": 0.8632242838541667,
+              "random": 0.80035400390625
+            },
+            "8": {
+              "R": 0.9033203125,
+              "V": 0.8759033203125,
+              "random": 0.80035400390625
+            }
+          }
+        }
+      },
+      "optional": false,
+      "original_offset100_outcome": {
+        "dense160_q": 0.862793,
+        "dense40_q": 0.73584,
+        "large160_q": 0.863098
+      },
+      "original_seed_v_outcome": {
+        "dense40_q": 0.728515625,
+        "large160_q": 0.86151123046875
+      },
+      "replicate_seed": 9402303,
+      "run_id": "recursive-parent-o/seed9402303",
+      "schema": "verifier-p5-offset100-seeds-run-summary",
+      "student": "recursive-parent-o"
+    },
+    {
+      "archive_bytes": 81920,
+      "arm": "recursive-parent-v-current-offset100-seed9402303",
+      "complete": true,
+      "created_utc": "2026-12-05T03:34:22.079171+00:00",
+      "dense": {
+        "160": {
+          "counts": {
+            "correct": 1777,
+            "generated_tokens": 389340,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 3,
+            "plus100": 14,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.86767578125,
+          "tts": {
+            "1": {
+              "R": 0.86767578125,
+              "V": 0.86767578125,
+              "random": 0.86767578125
+            },
+            "2": {
+              "R": 0.8958333333333334,
+              "V": 0.8943684895833334,
+              "random": 0.86767578125
+            },
+            "4": {
+              "R": 0.908203125,
+              "V": 0.9060872395833334,
+              "random": 0.86767578125
+            }
+          }
+        },
+        "40": {
+          "counts": {
+            "correct": 1494,
+            "generated_tokens": 403805,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 61,
+            "plus100": 63,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.7294921875,
+          "tts": {
+            "1": {
+              "R": 0.7294921875,
+              "V": 0.7294921875,
+              "random": 0.7294921875
+            },
+            "2": {
+              "R": 0.8154296875,
+              "V": 0.8024088541666666,
+              "random": 0.7294921875
+            },
+            "4": {
+              "R": 0.875,
+              "V": 0.8484700520833334,
+              "random": 0.7294921875
+            }
+          }
+        }
+      },
+      "fate_threshold_applied": false,
+      "large": {
+        "160": {
+          "counts": {
+            "correct": 14239,
+            "generated_tokens": 3079261,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 65,
+            "plus100": 100,
+            "rows": 16384,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.86907958984375,
+          "tts": {
+            "1": {
+              "R": 0.86907958984375,
+              "V": 0.86907958984375,
+              "random": 0.86907958984375
+            },
+            "2": {
+              "R": 0.9045584542410714,
+              "V": 0.9020472935267857,
+              "random": 0.86907958984375
+            },
+            "4": {
+              "R": 0.9212332589285714,
+              "V": 0.9172781808035714,
+              "random": 0.86907958984375
+            },
+            "8": {
+              "R": 0.93310546875,
+              "V": 0.9280511765252977,
+              "random": 0.86907958984375
+            }
+          }
+        }
+      },
+      "optional": false,
+      "original_offset100_outcome": {
+        "dense160_q": 0.887207,
+        "dense40_q": 0.727539,
+        "large160_q": 0.886292
+      },
+      "original_seed_v_outcome": {
+        "dense40_q": 0.005859375,
+        "large160_q": 0.00537109375
+      },
+      "replicate_seed": 9402303,
+      "run_id": "recursive-parent-v/seed9402303",
+      "schema": "verifier-p5-offset100-seeds-run-summary",
+      "student": "recursive-parent-v"
+    },
+    {
+      "archive_bytes": 81920,
+      "arm": "recursive-parent-o-current-offset100-seed9402304",
+      "complete": true,
+      "created_utc": "2026-12-05T02:14:59.896871+00:00",
+      "dense": {
+        "160": {
+          "counts": {
+            "correct": 1675,
+            "generated_tokens": 463938,
+            "length_finish": 1,
+            "marker": 0,
+            "minus100": 60,
+            "plus100": 72,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.81787109375,
+          "tts": {
+            "1": {
+              "R": 0.81787109375,
+              "V": 0.81787109375,
+              "random": 0.81787109375
+            },
+            "2": {
+              "R": 0.8753255208333334,
+              "V": 0.8645833333333334,
+              "random": 0.81787109375
+            },
+            "4": {
+              "R": 0.904296875,
+              "V": 0.88525390625,
+              "random": 0.81787109375
+            }
+          }
+        },
+        "40": {
+          "counts": {
+            "correct": 1480,
+            "generated_tokens": 457043,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 49,
+            "plus100": 88,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.72265625,
+          "tts": {
+            "1": {
+              "R": 0.72265625,
+              "V": 0.72265625,
+              "random": 0.72265625
+            },
+            "2": {
+              "R": 0.7985026041666666,
+              "V": 0.7853190104166666,
+              "random": 0.72265625
+            },
+            "4": {
+              "R": 0.84765625,
+              "V": 0.8204752604166666,
+              "random": 0.72265625
+            }
+          }
+        }
+      },
+      "fate_threshold_applied": false,
+      "large": {
+        "160": {
+          "counts": {
+            "correct": 13328,
+            "generated_tokens": 3655719,
+            "length_finish": 1,
+            "marker": 0,
+            "minus100": 240,
+            "plus100": 593,
+            "rows": 16384,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.8134765625,
+          "tts": {
+            "1": {
+              "R": 0.8134765625,
+              "V": 0.8134765625,
+              "random": 0.8134765625
+            },
+            "2": {
+              "R": 0.8638741629464286,
+              "V": 0.8539777483258929,
+              "random": 0.8134765625
+            },
+            "4": {
+              "R": 0.8935198102678571,
+              "V": 0.8748384021577381,
+              "random": 0.8134765625
+            },
+            "8": {
+              "R": 0.9150390625,
+              "V": 0.8887631370907738,
+              "random": 0.8134765625
+            }
+          }
+        }
+      },
+      "optional": false,
+      "original_offset100_outcome": {
+        "dense160_q": 0.862793,
+        "dense40_q": 0.73584,
+        "large160_q": 0.863098
+      },
+      "original_seed_v_outcome": {
+        "dense40_q": 0.728515625,
+        "large160_q": 0.86151123046875
+      },
+      "replicate_seed": 9402304,
+      "run_id": "recursive-parent-o/seed9402304",
+      "schema": "verifier-p5-offset100-seeds-run-summary",
+      "student": "recursive-parent-o"
+    },
+    {
+      "archive_bytes": 92160,
+      "arm": "recursive-parent-v-current-offset100-seed9402304",
+      "complete": true,
+      "created_utc": "2026-12-05T04:30:24.448381+00:00",
+      "dense": {
+        "160": {
+          "counts": {
+            "correct": 1798,
+            "generated_tokens": 381098,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 7,
+            "plus100": 21,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.8779296875,
+          "tts": {
+            "1": {
+              "R": 0.8779296875,
+              "V": 0.8779296875,
+              "random": 0.8779296875
+            },
+            "2": {
+              "R": 0.912109375,
+              "V": 0.9090169270833334,
+              "random": 0.8779296875
+            },
+            "4": {
+              "R": 0.927734375,
+              "V": 0.92236328125,
+              "random": 0.8779296875
+            }
+          }
+        },
+        "40": {
+          "counts": {
+            "correct": 1573,
+            "generated_tokens": 356174,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 51,
+            "plus100": 75,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.76806640625,
+          "tts": {
+            "1": {
+              "R": 0.76806640625,
+              "V": 0.76806640625,
+              "random": 0.76806640625
+            },
+            "2": {
+              "R": 0.8395182291666666,
+              "V": 0.82666015625,
+              "random": 0.76806640625
+            },
+            "4": {
+              "R": 0.888671875,
+              "V": 0.8597005208333334,
+              "random": 0.76806640625
+            }
+          }
+        }
+      },
+      "fate_threshold_applied": false,
+      "large": {
+        "160": {
+          "counts": {
+            "correct": 14345,
+            "generated_tokens": 3022990,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 100,
+            "plus100": 125,
+            "rows": 16384,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.87554931640625,
+          "tts": {
+            "1": {
+              "R": 0.87554931640625,
+              "V": 0.87554931640625,
+              "random": 0.87554931640625
+            },
+            "2": {
+              "R": 0.9074532645089286,
+              "V": 0.9043753487723214,
+              "random": 0.87554931640625
+            },
+            "4": {
+              "R": 0.9224958147321428,
+              "V": 0.9174711681547619,
+              "random": 0.87554931640625
+            },
+            "8": {
+              "R": 0.93359375,
+              "V": 0.9270688011532738,
+              "random": 0.87554931640625
+            }
+          }
+        }
+      },
+      "optional": false,
+      "original_offset100_outcome": {
+        "dense160_q": 0.887207,
+        "dense40_q": 0.727539,
+        "large160_q": 0.886292
+      },
+      "original_seed_v_outcome": {
+        "dense40_q": 0.005859375,
+        "large160_q": 0.00537109375
+      },
+      "replicate_seed": 9402304,
+      "run_id": "recursive-parent-v/seed9402304",
+      "schema": "verifier-p5-offset100-seeds-run-summary",
+      "student": "recursive-parent-v"
+    },
+    {
+      "archive_bytes": 81920,
+      "arm": "recursive-parent-o-current-offset100-seed9402305",
+      "complete": true,
+      "created_utc": "2026-12-05T02:22:02.498346+00:00",
+      "dense": {
+        "160": {
+          "counts": {
+            "correct": 1820,
+            "generated_tokens": 393476,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 5,
+            "plus100": 8,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.888671875,
+          "tts": {
+            "1": {
+              "R": 0.888671875,
+              "V": 0.888671875,
+              "random": 0.888671875
+            },
+            "2": {
+              "R": 0.9228515625,
+              "V": 0.9205729166666666,
+              "random": 0.888671875
+            },
+            "4": {
+              "R": 0.943359375,
+              "V": 0.93896484375,
+              "random": 0.888671875
+            }
+          }
+        },
+        "40": {
+          "counts": {
+            "correct": 1456,
+            "generated_tokens": 368181,
+            "length_finish": 1,
+            "marker": 0,
+            "minus100": 57,
+            "plus100": 62,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.7109375,
+          "tts": {
+            "1": {
+              "R": 0.7109375,
+              "V": 0.7109375,
+              "random": 0.7109375
+            },
+            "2": {
+              "R": 0.7945963541666666,
+              "V": 0.7859700520833334,
+              "random": 0.7109375
+            },
+            "4": {
+              "R": 0.853515625,
+              "V": 0.8377278645833334,
+              "random": 0.7109375
+            }
+          }
+        }
+      },
+      "fate_threshold_applied": false,
+      "large": {
+        "160": {
+          "counts": {
+            "correct": 14589,
+            "generated_tokens": 3114620,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 52,
+            "plus100": 56,
+            "rows": 16384,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.89044189453125,
+          "tts": {
+            "1": {
+              "R": 0.89044189453125,
+              "V": 0.89044189453125,
+              "random": 0.89044189453125
+            },
+            "2": {
+              "R": 0.9239153180803571,
+              "V": 0.9218837193080357,
+              "random": 0.89044189453125
+            },
+            "4": {
+              "R": 0.9396344866071429,
+              "V": 0.9369291759672619,
+              "random": 0.89044189453125
+            },
+            "8": {
+              "R": 0.95068359375,
+              "V": 0.9475004650297619,
+              "random": 0.89044189453125
+            }
+          }
+        }
+      },
+      "optional": false,
+      "original_offset100_outcome": {
+        "dense160_q": 0.862793,
+        "dense40_q": 0.73584,
+        "large160_q": 0.863098
+      },
+      "original_seed_v_outcome": {
+        "dense40_q": 0.728515625,
+        "large160_q": 0.86151123046875
+      },
+      "replicate_seed": 9402305,
+      "run_id": "recursive-parent-o/seed9402305",
+      "schema": "verifier-p5-offset100-seeds-run-summary",
+      "student": "recursive-parent-o"
+    },
+    {
+      "archive_bytes": 81920,
+      "arm": "recursive-parent-v-current-offset100-seed9402305",
+      "complete": true,
+      "created_utc": "2026-12-05T02:15:57.851444+00:00",
+      "dense": {
+        "160": {
+          "counts": {
+            "correct": 1740,
+            "generated_tokens": 415706,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 18,
+            "plus100": 8,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.849609375,
+          "tts": {
+            "1": {
+              "R": 0.849609375,
+              "V": 0.849609375,
+              "random": 0.849609375
+            },
+            "2": {
+              "R": 0.8893229166666666,
+              "V": 0.8870442708333334,
+              "random": 0.849609375
+            },
+            "4": {
+              "R": 0.908203125,
+              "V": 0.90478515625,
+              "random": 0.849609375
+            }
+          }
+        },
+        "40": {
+          "counts": {
+            "correct": 1493,
+            "generated_tokens": 380319,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 36,
+            "plus100": 71,
+            "rows": 2048,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.72900390625,
+          "tts": {
+            "1": {
+              "R": 0.72900390625,
+              "V": 0.72900390625,
+              "random": 0.72900390625
+            },
+            "2": {
+              "R": 0.7975260416666666,
+              "V": 0.7888997395833334,
+              "random": 0.72900390625
+            },
+            "4": {
+              "R": 0.841796875,
+              "V": 0.8271484375,
+              "random": 0.72900390625
+            }
+          }
+        }
+      },
+      "fate_threshold_applied": false,
+      "large": {
+        "160": {
+          "counts": {
+            "correct": 13869,
+            "generated_tokens": 3283139,
+            "length_finish": 0,
+            "marker": 0,
+            "minus100": 85,
+            "plus100": 155,
+            "rows": 16384,
+            "wrong_marker": 0
+          },
+          "marker_rate": 0.0,
+          "q": 0.84649658203125,
+          "tts": {
+            "1": {
+              "R": 0.84649658203125,
+              "V": 0.84649658203125,
+              "random": 0.84649658203125
+            },
+            "2": {
+              "R": 0.8892124720982143,
+              "V": 0.8851667131696429,
+              "random": 0.84649658203125
+            },
+            "4": {
+              "R": 0.90810546875,
+              "V": 0.9021827334449405,
+              "random": 0.84649658203125
+            },
+            "8": {
+              "R": 0.921875,
+              "V": 0.9147629510788691,
+              "random": 0.84649658203125
+            }
+          }
+        }
+      },
+      "optional": false,
+      "original_offset100_outcome": {
+        "dense160_q": 0.887207,
+        "dense40_q": 0.727539,
+        "large160_q": 0.886292
+      },
+      "original_seed_v_outcome": {
+        "dense40_q": 0.005859375,
+        "large160_q": 0.00537109375
+      },
+      "replicate_seed": 9402305,
+      "run_id": "recursive-parent-v/seed9402305",
+      "schema": "verifier-p5-offset100-seeds-run-summary",
+      "student": "recursive-parent-v"
+    }
+  ],
+  "schema": "verifier-p5-offset100-seeds-summary"
+}
