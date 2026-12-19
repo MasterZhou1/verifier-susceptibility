@@ -6,9 +6,12 @@
 
 <sup>1</sup>Duke University · <sup>2</sup>The University of Chicago · <sup>3</sup>George Washington University
 
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-4b44ce.svg)](https://openreview.net/forum?id=zEYuYszpie)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.10167-b31b1b.svg)](https://arxiv.org/abs/2612.10167)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](pyproject.toml)
+
+*ICLR 2027*
 
 </div>
 
@@ -110,15 +113,12 @@ python scripts/run_kappa_probe.py \
 ## Citation
 
 ```bibtex
-@article{zhou2026imperfectverifiers,
-  title         = {What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking},
-  author        = {Zhou, Yufa and Yin, Xunjian and Wang, Yichen and Li, Yu and Zhang, Anru R.},
-  journal       = {arXiv preprint arXiv:2612.10167},
-  year          = {2026},
-  eprint        = {2612.10167},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.LG},
-  url           = {https://arxiv.org/abs/2612.10167}
+@inproceedings{zhou2027imperfectverifiers,
+  title     = {What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking},
+  author    = {Zhou, Yufa and Yin, Xunjian and Wang, Yichen and Li, Yu and Zhang, Anru R.},
+  booktitle = {The Fifteenth International Conference on Learning Representations},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=zEYuYszpie}
 }
 ```
 
